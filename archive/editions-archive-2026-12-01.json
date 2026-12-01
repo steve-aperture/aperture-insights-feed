@@ -1,0 +1,534 @@
+{
+ "archived_at": "2026-12-01T13:37:15Z",
+ "note": "Editions trimmed from latest-insights.json by the 30-edition cap.",
+ "editions": [
+  {
+   "edition_date": "2026-10-20",
+   "generated_at": "2026-10-20T12:35:39Z",
+   "headline": "Today's Healthcare Insights",
+   "subheadline": "A cross-source executive briefing on healthcare policy, operations, and market signals.",
+   "summary_note": "Today's edition leads with CMS's new exclusion authority, manufacturer moves to defend the 340B rebate pilot, an organ-sparing rectal cancer approval, and China's proposed biotech export controls. It also covers Medicaid eligibility-vendor oversight, a new NIH women's health division, a Parkview Health network outage, Atrium's behavioral-health build, rural workforce funding, and earlier items on ballot measures, launch prices, mental-health access, residency hours, clinical AI, and measles.",
+   "publish_ready": true,
+   "source_run": {
+    "sources_targeted": [
+     "Gmail labels: InsightsSources/Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare",
+     "STAT News RSS",
+     "Healthcare Dive RSS",
+     "Fierce Healthcare RSS",
+     "Targeted web searches on CMS/HHS/FDA, payer/provider issues, digital health and AI, drug pricing, workforce, and public health"
+    ],
+    "sources_successful": [
+     "STAT News RSS fetched and parsed; October 20 reporting on drug launch prices, state ballot measures, and resident work-hour rules was reviewed.",
+     "Healthcare Dive RSS fetched and screened against recent editions.",
+     "Targeted web searches and primary materials from The Ohio State University, ACGME, CDC, and court records corroborated the selected items.",
+     "Curation pass: STAT News RSS re-fetched and Oct. 19 items on the NIH women's health order and China biotech controls selected; Healthcare Dive RSS supplied the 340B intervention item.",
+     "Primary sources (FDA, CMS, China MOFCOM, Federal Register via Sidley Austin, Atrium Health) and KFF Health News, Becker's, and Fierce Biotech corroborated 10 added items."
+    ],
+    "sources_failed": [
+     "Fierce Healthcare RSS returned an HTTP 200 response, but strict XML parsing stopped at an undefined entity; its available headlines were screened and the selected AI-settlement item was cross-checked against court-record and Modern Healthcare results.",
+     "Gmail label searches for Healthcare Brew, Healthcare Dive, Hospitalogy, and Modern Healthcare returned no messages for the run window."
+    ],
+    "run_notes": "Compared candidates with the October 19 edition and the recent feed to avoid repeating yesterday's items. The resident-hours story is an opinion about a draft, not a finalized standard; CDC measles figures are the latest weekly tally available, as of October 15. Curation pass retained all 6 automated items and added 10 new ones (16 total). Screened out repeats: Kaufman Hall Q3 M&A (covered Oct. 15), CMS readmission penalties (covered Oct. 9), and older items such as Vocca's Oct. 6 funding and Ascension Seton's Oct. 1 deal announcement. The GLP-1 surgery study is a meeting abstract, not peer-reviewed."
+   },
+   "editorial_buckets": [
+    {
+     "name": "Policy, Payment, and Regulation",
+     "synthesis": "Federal enforcement and oversight are broadening: CMS gains exclusion power, manufacturers join the 340B rebate fight, and Congress presses on Medicaid eligibility vendors. A new NIH women's health division adds a research-priority signal, while state ballot measures shape near-term policy sentiment.",
+     "items": [
+      {
+       "item_id": "2026-10-20-hhs-delegates-exclusion-authority-to-cms",
+       "canonical_topic": "hhs-delegates-exclusion-authority-to-cms",
+       "duplicate_group": "hhs-delegates-exclusion-authority-to-cms",
+       "priority_score": 9,
+       "primary_source": "Federal Register / Sidley Austin",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "Sidley Austin: HHS Secretary Extends HHS-OIG Exclusion Authority to CMS",
+         "url": "https://www.sidley.com/en/insights/newsupdates/2026/10/hhs-secretary-extends-hhs-oig-exclusion-authority-to-cms",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "HHS hands CMS permissive exclusion authority, widening program-integrity enforcement",
+       "summary": "HHS Secretary Robert F. Kennedy Jr. on Oct. 13 delegated Section 1128(b) permissive exclusion authority to the CMS Administrator, effective immediately (91 Fed. Reg. 65219, Oct. 14). HHS-OIG keeps its mandatory and permissive exclusion powers; CMS did not receive hearing or rulemaking authority, and has not said how it will use the new power or coordinate with OIG.",
+       "strategic_implication": "Providers should expect faster, data-driven exclusion activity tied to claims and enrollment analytics, and should tighten screening of employees and contractors against exclusion lists to limit civil monetary penalty exposure.",
+       "confidence": "high",
+       "tags": [
+        "program-integrity",
+        "cms",
+        "oig",
+        "exclusions",
+        "compliance"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-nih-womens-health-division-executive-order",
+       "canonical_topic": "nih-womens-health-division-executive-order",
+       "duplicate_group": "nih-womens-health-division-executive-order",
+       "priority_score": 8,
+       "primary_source": "STAT",
+       "source_tier": "Tier 2",
+       "source_refs": [
+        {
+         "source": "STAT: Trump orders creation of NIH initiative on women's health",
+         "url": "https://www.statnews.com/2026/10/19/executive-order-melania-trump-nih-division-on-womens-health/",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "Executive order creates an NIH women's health division and a White House task force",
+       "summary": "President Trump signed an executive order Oct. 19 directing NIH to stand up a women's health division within 90 days and creating a White House task force led by chief of staff Susie Wiles. NIH said the division will work alongside, not replace, its Office of Research on Women's Health; funding for the division was not specified.",
+       "strategic_implication": "Academic medical centers and life-sciences sponsors should watch for new NIH priorities on sex-as-a-biological-variable requirements and trial inclusion, though budget details remain unclear.",
+       "confidence": "medium",
+       "tags": [
+        "nih",
+        "womens-health",
+        "research-policy",
+        "executive-order"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-drugmakers-intervene-340b-rebate-pilot-suit",
+       "canonical_topic": "drugmakers-intervene-340b-rebate-pilot-suit",
+       "duplicate_group": "drugmakers-intervene-340b-rebate-pilot-suit",
+       "priority_score": 8,
+       "primary_source": "Healthcare Dive",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "Healthcare Dive: Drugmakers seek to intervene in lawsuit challenging 340B pilot",
+         "url": "https://www.healthcaredive.com/news/drugmakers-seek-to-intervene-in-lawsuit-challenging-340b-pilot/833354/",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "AbbVie, BMS, Boehringer and PhRMA move to defend the 340B rebate pilot in court",
+       "summary": "AbbVie, Bristol-Myers Squibb and Boehringer Ingelheim filed an Oct. 14 motion to intervene in the American Hospital Association's suit against HHS over the renewed 340B rebate pilot; PhRMA filed separately. The administration revived the post-purchase rebate model in July after an earlier version was scrapped following a hospital court win. No ruling on the motions has been reported.",
+       "strategic_implication": "340B hospitals should plan for prolonged litigation and model cash-flow effects of a rebate-based model, since manufacturer participation raises the odds of a contested, drawn-out case.",
+       "confidence": "high",
+       "tags": [
+        "340b",
+        "drug-pricing",
+        "litigation",
+        "hospitals"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-senators-medicaid-eligibility-contractor-standards",
+       "canonical_topic": "senators-medicaid-eligibility-contractor-standards",
+       "duplicate_group": "senators-medicaid-eligibility-contractor-standards",
+       "priority_score": 7,
+       "primary_source": "KFF Health News",
+       "source_tier": "Tier 2",
+       "source_refs": [
+        {
+         "source": "KFF Health News: Democrats Demand Tougher Standards for Companies Running Medicaid Systems",
+         "url": "https://kffhealthnews.org/medicaid/medicaid-eligibility-computer-systems-deloitte-democratic-senators-demand-tougher-standards/",
+         "source_type": "web",
+         "published_at": "2026-10-20T00:00:00Z"
+        }
+       ],
+       "title": "Senate Democrats press CMS for binding standards on Medicaid eligibility-system vendors",
+       "summary": "Three Democratic senators, a year after probing Deloitte, GDIT, Gainwell and Conduent, urged CMS to require mandatory contract standards as a condition of federal funding and to publish contracts, change orders and vendor performance data. CMS said in August it intends to develop Medicaid systems standards; the push comes as states implement six-month redeterminations and work-requirement verification.",
+       "strategic_implication": "States and vendors should prepare for heavier scrutiny of eligibility-system performance as work-requirement and redetermination workloads rise; providers should anticipate coverage churn from system errors.",
+       "confidence": "high",
+       "tags": [
+        "medicaid",
+        "eligibility",
+        "work-requirements",
+        "state-it",
+        "vendors"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-health-care-midterm-ballot-measures",
+       "canonical_topic": "health-care-midterm-ballot-measures",
+       "duplicate_group": "health-care-midterm-ballot-measures",
+       "priority_score": 6,
+       "primary_source": "STAT News",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "STAT News RSS",
+         "url": "https://www.statnews.com/2026/10/20/what-health-policy-battles-reveal-about-america-midterms-2026/",
+         "source_type": "rss",
+         "published_at": "2026-10-20T08:30:00Z"
+        }
+       ],
+       "title": "State health ballot measures put abortion, Medicaid and transgender-youth policies in focus",
+       "summary": "Four states will consider measures barring transgender youth from school athletic teams aligned with their gender identity, including two states that already have bans. Other ballot topics include abortion access, Medicaid expansion and school meals, while the overall volume of health-related initiatives is lower than in 2024.",
+       "strategic_implication": "Multistate health systems, plans and associations should map the specific measures in their operating states and prepare for post-election changes in policy and community needs.",
+       "confidence": "high",
+       "tags": [
+        "health-policy",
+        "state-ballot",
+        "abortion",
+        "medicaid"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Digital Health and AI",
+     "synthesis": "A clinical-AI dispute ended without a public merits ruling, while a systemwide outage at Parkview Health shows how quickly patient-facing digital channels can fail. Downtime readiness and vendor safeguards remain the actionable takeaways.",
+     "items": [
+      {
+       "item_id": "2026-10-20-parkview-health-network-offline",
+       "canonical_topic": "parkview-health-network-offline",
+       "duplicate_group": "parkview-health-network-offline",
+       "priority_score": 8,
+       "primary_source": "Becker's Hospital Review",
+       "source_tier": "Tier 2",
+       "source_refs": [
+        {
+         "source": "Becker's Hospital Review: Parkview Health takes network offline after suspicious activity",
+         "url": "https://www.beckershospitalreview.com/healthcare-information-technology/digital-health/parkview-health-takes-network-offline-after-suspicious-activity/",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "Parkview Health takes its network offline after suspicious activity, disrupting MyChart",
+       "summary": "Fort Wayne, Ind.-based Parkview Health took its network offline after detecting suspicious activity, leaving its MyChart portal unavailable, halting appointment reminders and driving up call volume. Parkview first notified patients Oct. 18 and has not said whether the event was a cyberattack.",
+       "strategic_implication": "Health systems should rehearse downtime procedures for patient-facing channels, including call-center surge plans and manual reminder workflows, because portal outages quickly shift load to phones and clinics.",
+       "confidence": "medium",
+       "tags": [
+        "cybersecurity",
+        "downtime",
+        "patient-portal",
+        "health-systems"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-openevidence-doximity-settlement",
+       "canonical_topic": "openevidence-doximity-settlement",
+       "duplicate_group": "openevidence-doximity-settlement",
+       "priority_score": 7,
+       "primary_source": "U.S. District Court for the District of Massachusetts",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "CourtListener docket",
+         "url": "https://www.courtlistener.com/docket/70596804/openevidence-inc-v-doximity-inc/",
+         "source_type": "web",
+         "published_at": "2026-10-16T00:00:00Z"
+        },
+        {
+         "source": "Modern Healthcare",
+         "url": "https://www.modernhealthcare.com/health-tech/mh-openevidence-doximity-ai-lawsuit/",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "OpenEvidence and Doximity resolve clinical-AI dispute without a public merits ruling",
+       "summary": "OpenEvidence and Doximity resolved their Massachusetts federal case, and the docket records dismissal with prejudice of all claims and counterclaims on October 16. The parties will bear their own costs and attorneys' fees; settlement terms were not disclosed, so the allegations were not resolved through a public merits decision.",
+       "strategic_implication": "The case sets no public merits precedent, leaving clinical-AI vendors to manage platform access, user verification and intellectual-property protections through product controls and contracts.",
+       "confidence": "high",
+       "tags": [
+        "digital-health",
+        "clinical-ai",
+        "legal-risk",
+        "healthcare-technology"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Market and Industry Signals",
+     "synthesis": "An organ-sparing rectal cancer approval and China's proposed biotech export controls both reshape deal and care pathways, alongside evidence that net launch prices remain elevated.",
+     "items": [
+      {
+       "item_id": "2026-10-20-new-medicine-launch-net-prices",
+       "canonical_topic": "new-medicine-launch-net-prices",
+       "duplicate_group": "new-medicine-launch-net-prices",
+       "priority_score": 8,
+       "primary_source": "ICER and West Health analysis, reported by STAT News",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "STAT News RSS",
+         "url": "https://www.statnews.com/pharmalot/2026/10/20/launch-price-of-new-medicines-drop-very-slightly-2025/",
+         "source_type": "rss",
+         "published_at": "2026-10-20T10:30:00Z"
+        }
+       ],
+       "title": "Net launch prices for new medicines rose 35% from 2022 to 2025, ICER analysis finds",
+       "summary": "An ICER and West Health analysis found the inflation-adjusted median net launch price for 202 newly launched medicines increased from $173,000 in 2022 to $257,000 in 2025, a 35% rise. About one quarter of 2025 launches had net prices above $500,000, while another 34% were priced between $200,000 and $500,000.",
+       "strategic_implication": "Payers and health systems should model net and list prices separately in formulary and budget decisions, with high-priced launches creating added pressure on affordability and coverage strategy.",
+       "confidence": "high",
+       "tags": [
+        "drug-pricing",
+        "net-price",
+        "launch-pricing",
+        "payer-budget"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-fda-dostarlimab-rectal-cancer-accelerated-approval",
+       "canonical_topic": "fda-dostarlimab-rectal-cancer-accelerated-approval",
+       "duplicate_group": "fda-dostarlimab-rectal-cancer-accelerated-approval",
+       "priority_score": 8,
+       "primary_source": "U.S. Food and Drug Administration",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "FDA: FDA Approves Immunotherapy That May Allow Certain Patients with Rectal Cancer to Avoid Chemotherapy, Radiation and Surgery",
+         "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        },
+        {
+         "source": "FDA: FDA grants accelerated approval to dostarlimab for locally advanced rectal cancer",
+         "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "FDA grants accelerated approval to dostarlimab for dMMR/MSI-H rectal cancer, sparing many patients surgery",
+       "summary": "FDA on Oct. 19 granted accelerated approval to GSK's Jemperli for previously untreated stage II/III dMMR or MSI-H locally advanced rectal cancer. In the 154-patient AZUR-1 trial, 110 patients (71%) needed no further treatment and had no progression; the review finished nearly four months early, and continued follow-up is required to confirm durable benefit.",
+       "strategic_implication": "Cancer programs should ensure universal MMR/MSI testing at rectal cancer diagnosis and build watch-and-wait surveillance capacity, which may shift volume away from surgery and radiation for this subgroup.",
+       "confidence": "high",
+       "tags": [
+        "fda",
+        "oncology",
+        "immunotherapy",
+        "biomarker-testing"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-china-biotech-technology-export-controls",
+       "canonical_topic": "china-biotech-technology-export-controls",
+       "duplicate_group": "china-biotech-technology-export-controls",
+       "priority_score": 7,
+       "primary_source": "China Ministry of Commerce",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "China Ministry of Commerce and Ministry of Science and Technology Announcement 2026 No. 48",
+         "url": "https://www.mofcom.gov.cn:8443/zcfb/blgg/gg/2026/art/2026/art_05e2643a8ca04eb9adf9dd0542991fe4.html",
+         "source_type": "web",
+         "published_at": "2026-10-16T00:00:00Z"
+        },
+        {
+         "source": "Fierce Biotech: China looks to ban foreign acquisitions of critical biopharma platforms",
+         "url": "https://www.fiercebiotech.com/biotech/china-looks-ban-foreign-acquisitions-critical-biopharma-platforms",
+         "source_type": "web",
+         "published_at": "2026-10-16T00:00:00Z"
+        },
+        {
+         "source": "STAT: China moves to restrict foreign biotech acquisitions",
+         "url": "https://www.statnews.com/2026/10/19/biotech-news-china-moves-to-restrict-foreign-biotech-acquisitons/",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "China proposes export controls that would block foreign takeovers of key biotech platforms",
+       "summary": "China's commerce and science ministries on Oct. 16 proposed adding 40 technologies, including five biomedicine items covering cell and gene therapy, small nucleic acid drugs and pathogen work, to the export-control catalog, with comments due Nov. 15. Pre-export registration applies immediately; licensing without ownership transfer would get facilitated treatment, preserving common out-licensing deals.",
+       "strategic_implication": "Pharma business-development teams should expect slower, more conditional China-sourced asset acquisitions and favor licensing structures, while monitoring the final rule.",
+       "confidence": "medium",
+       "tags": [
+        "china",
+        "biotech",
+        "export-controls",
+        "licensing",
+        "m-and-a"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Provider Operations",
+     "synthesis": "Behavioral-health access is a dual signal: Atrium's $340 million capacity build contrasts with study evidence that listed commercial networks often fail to deliver appointments.",
+     "items": [
+      {
+       "item_id": "2026-10-20-commercial-mental-health-directory-access",
+       "canonical_topic": "commercial-mental-health-directory-access",
+       "duplicate_group": "commercial-mental-health-directory-access",
+       "priority_score": 8,
+       "primary_source": "The Ohio State University / JAMA Health Forum",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "The Ohio State University",
+         "url": "https://news.osu.edu/having-insurance-doesnt-mean-you-can-get-a-mental-health-appointment/",
+         "source_type": "web",
+         "published_at": "2026-10-16T15:17:00Z"
+        }
+       ],
+       "title": "Study finds inaccurate commercial mental-health directories and limited appointment access",
+       "summary": "Researchers called 5,822 psychiatrists and psychologists listed in commercial-plan directories across five states and analyzed 2,252 calls after excluding those that could not reach a person. Only 24% of answered calls led to an appointment with the listed clinician, 56% of analyzed calls found directory inaccuracies, and callers were quoted an average 20.5-day wait.",
+       "strategic_implication": "Plans and health systems should measure actual appointment availability and directory accuracy, not roster counts alone, to identify network-adequacy and member-access gaps.",
+       "confidence": "high",
+       "tags": [
+        "behavioral-health",
+        "network-adequacy",
+        "access-to-care",
+        "provider-directories"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-atrium-health-340m-behavioral-health-investment",
+       "canonical_topic": "atrium-health-340m-behavioral-health-investment",
+       "duplicate_group": "atrium-health-340m-behavioral-health-investment",
+       "priority_score": 7,
+       "primary_source": "Atrium Health",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "Atrium Health: Atrium Health Announces Historic $340 Million Investment to Transform Behavioral Healthcare in the Region",
+         "url": "https://atriumhealth.org/about-us/newsroom/news/2026/10/atrium-health-announces-historic-investment-to-transform-behavioral-healthcare-in-the-region",
+         "source_type": "web",
+         "published_at": "2026-10-15T00:00:00Z"
+        },
+        {
+         "source": "North Carolina Health News: Atrium announces new behavioral health hospital in Charlotte",
+         "url": "https://www.northcarolinahealthnews.org/2026/10/17/atrium-new-behavioral-health-hospital-charlotte/",
+         "source_type": "web",
+         "published_at": "2026-10-17T00:00:00Z"
+        }
+       ],
+       "title": "Atrium commits $340 million to behavioral health, adding a 168-bed Charlotte hospital location",
+       "summary": "Atrium Health announced a five-year, $340 million behavioral-health commitment centered on a renovated north Charlotte hospital location with 168 pediatric and adult beds, a net gain of 102. Plans include a behavioral-health emergency department and expanded crisis stabilization; by renovating rather than building new, Atrium expects to open in 2028, 12 to 18 months sooner.",
+       "strategic_implication": "The adaptive-reuse approach is a replicable way to add psychiatric capacity faster, and dedicated behavioral ED and crisis units can relieve boarding in general emergency departments.",
+       "confidence": "high",
+       "tags": [
+        "behavioral-health",
+        "capacity",
+        "capital-investment",
+        "emergency-department"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Workforce & Clinical Practice",
+     "synthesis": "Workforce pipeline funding continues through state rural transformation awards, while residency-hour debate, early GLP-1 perioperative evidence, and rising measles cases shape clinical practice.",
+     "items": [
+      {
+       "item_id": "2026-10-20-us-measles-cases-weekly-update",
+       "canonical_topic": "us-measles-cases-weekly-update",
+       "duplicate_group": "us-measles-cases-weekly-update",
+       "priority_score": 9,
+       "primary_source": "Centers for Disease Control and Prevention",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "CDC Measles Cases and Outbreaks",
+         "url": "https://www.cdc.gov/measles/data-research/index.html",
+         "source_type": "web",
+         "published_at": "2026-10-17T00:00:00Z"
+        },
+        {
+         "source": "Center for Infectious Disease Research and Policy (CIDRAP)",
+         "url": "https://www.cidrap.umn.edu/measles/us-measles-cases-grow-8-1-week-total-4410-cases",
+         "source_type": "web",
+         "published_at": "2026-10-16T00:00:00Z"
+        }
+       ],
+       "title": "CDC weekly tally adds 330 measles cases, bringing 2026 U.S. total to 4,410",
+       "summary": "CDC counted 4,410 confirmed U.S. measles cases as of October 15, 330 more than the prior week's tally, across 42 outbreaks reported in 2026. The agency said 96% of cases were outbreak-associated and reported 451 hospitalizations; the counts are preliminary.",
+       "strategic_implication": "Hospitals and public-health teams should sustain vaccination outreach, exposure response and readiness for additional cases in outbreak-affected communities.",
+       "confidence": "high",
+       "tags": [
+        "measles",
+        "infectious-disease",
+        "outbreak-response",
+        "vaccination"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-acgme-resident-work-hour-draft",
+       "canonical_topic": "acgme-resident-work-hour-draft",
+       "duplicate_group": "acgme-resident-work-hour-draft",
+       "priority_score": 7,
+       "primary_source": "Accreditation Council for Graduate Medical Education",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "ACGME proposed Common Program Requirements",
+         "url": "https://www.acgme.org/globalassets/pfassets/reviewandcomment/2026/cprresidency_rc_09082026.pdf",
+         "source_type": "web",
+         "published_at": "2026-09-08T00:00:00Z"
+        },
+        {
+         "source": "STAT News RSS",
+         "url": "https://www.statnews.com/2026/10/20/acgme-resident-physicians-work-hour-rules-time-off-between-shifts/",
+         "source_type": "rss",
+         "published_at": "2026-10-20T08:30:00Z"
+        }
+       ],
+       "title": "ACGME resident work-hour draft draws safety scrutiny ahead of Oct. 22 comment deadline",
+       "summary": "ACGME's draft requirements would raise required time off after 24-hour in-house call from 12 to 14 hours and more explicitly apply the 80-hour weekly cap within a rotation. A STAT First Opinion argues that other provisions could weaken protections between shifts and overnight call; the proposal is not final, and comments are open through October 22.",
+       "strategic_implication": "Residency sponsors should test scheduling and fatigue-risk scenarios against the draft and consider submitting feedback before the comment period closes.",
+       "confidence": "medium",
+       "tags": [
+        "resident-physicians",
+        "work-hours",
+        "accreditation",
+        "patient-safety"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-cms-rhtp-maryland-workforce-funding",
+       "canonical_topic": "cms-rhtp-maryland-workforce-funding",
+       "duplicate_group": "cms-rhtp-maryland-workforce-funding",
+       "priority_score": 6,
+       "primary_source": "Centers for Medicare & Medicaid Services",
+       "source_tier": "Tier 1",
+       "source_refs": [
+        {
+         "source": "CMS: Trump Administration Announces More Than $16 Million for Rural Healthcare Workforce Training and Retention Across Maryland",
+         "url": "https://www.cms.gov/newsroom/press-releases/trump-administration-announces-more-16-million-rural-healthcare-workforce-training-retention-across",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "CMS directs $16.4 million in rural transformation funds to Maryland workforce training and retention",
+       "summary": "CMS announced $16.4 million in Rural Health Transformation Program funding for Maryland to train new healthcare workers, expand registered apprenticeships, reduce certification costs and help rural communities recruit and retain nurses, physician assistants, physicians and dentists. The award is one part of Maryland's fiscal 2026 RHTP allocation.",
+       "strategic_implication": "Rural providers should align recruitment and apprenticeship plans with state RHTP workforce streams, as the program increasingly funds rapid-deployment pipeline projects state by state.",
+       "confidence": "high",
+       "tags": [
+        "rural-health",
+        "workforce",
+        "rhtp",
+        "cms"
+       ]
+      },
+      {
+       "item_id": "2026-10-20-glp1-use-before-surgery-outcomes-study",
+       "canonical_topic": "glp1-use-before-surgery-outcomes-study",
+       "duplicate_group": "glp1-use-before-surgery-outcomes-study",
+       "priority_score": 6,
+       "primary_source": "Becker's Hospital Review",
+       "source_tier": "Tier 2",
+       "source_refs": [
+        {
+         "source": "Becker's Hospital Review: GLP-1s may benefit patients after surgery: 6 study notes",
+         "url": "https://www.beckershospitalreview.com/glp-1s/glp-1s-may-protect-patients-after-surgery-6-study-notes/",
+         "source_type": "web",
+         "published_at": "2026-10-20T00:00:00Z"
+        },
+        {
+         "source": "Medical Daily: GLP-1 users had slightly lower odds of heart problems and infections after surgery",
+         "url": "https://www.medicaldaily.com/glp-1-surgery-heart-complications-infections-study-2-million-480122",
+         "source_type": "web",
+         "published_at": "2026-10-19T00:00:00Z"
+        }
+       ],
+       "title": "Study of 2 million surgical patients links GLP-1 use to modestly fewer complications",
+       "summary": "An Epic Cosmos analysis presented Oct. 18 at the ANESTHESIOLOGY 2026 meeting found GLP-1 users had 11% lower odds of major cardiovascular events and 8% lower odds of postoperative infections after elective surgery. Absolute differences were small (1.0% vs. 1.1% for cardiac events; 4.9% vs. 5.3% for infections), and the observational, not-yet-peer-reviewed design cannot show causation.",
+       "strategic_implication": "Perioperative teams should not change GLP-1 holding protocols on this evidence alone, but the findings support individualized decisions under existing multisociety guidance.",
+       "confidence": "medium",
+       "tags": [
+        "glp-1",
+        "perioperative",
+        "anesthesiology",
+        "clinical-evidence"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

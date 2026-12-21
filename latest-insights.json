@@ -3,6 +3,930 @@
   "workflow_version": "2.0",
   "editions": [
     {
+      "edition_date": "2026-12-21",
+      "generated_at": "2026-12-21T13:30:00Z",
+      "headline": "Today's Healthcare Insights",
+      "subheadline": "A cross-source executive briefing on healthcare policy, operations, and market signals.",
+      "summary_note": "Congress cleared the Health Care Extenders and Improvement Act early Sunday, giving physicians a 2027 Medicare pay fix, codifying price transparency and banning Medicaid PBM spread pricing, but leaving 340B rebates and insulin for next year. The Senate also confirmed Nicole Saphier as surgeon general and a new HHS tier. California sued CMS over $2.26 billion in withheld Medicaid funds, CMS fined UnitedHealth and six MA plans, and 20 insurers are now suing over star ratings. OhioHealth disclosed a 3 million-person breach, BGH projects a 9.5% employer cost trend, and KFF Health News finds Florida safety-net trauma centers squeezed by Medicaid, ACA and property-tax cuts. Sources include STAT, KFF Health News, Becker's, Healthcare Dive, BioPharma Dive, MedPage Today, MedCity News, Politico and Senate releases.",
+      "publish_ready": true,
+      "source_run": {
+        "sources_targeted": [
+          "Gmail labels InsightsSources/Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare",
+          "STAT News RSS (main, health, pharma, health-tech, politics)",
+          "Healthcare Dive, BioPharma Dive, KFF Health News, Becker's (Hospital Review, Payer), Healthcare Brew, MedCity News and MedPage Today RSS"
+        ],
+        "sources_successful": [
+          "STAT News RSS fetched and screened from the afternoon of Dec. 18 through the morning of Dec. 21",
+          "Healthcare Dive, BioPharma Dive, KFF Health News, Becker's Hospital Review, Becker's Payer Issues, MedCity News and MedPage Today RSS fetched and screened",
+          "Articles read on STAT, KFF Health News, Healthcare Dive, BioPharma Dive and MedPage Today; Becker's full text read from RSS; Politico, The Hill and Senate Finance Committee releases used to verify the health package"
+        ],
+        "sources_failed": [
+          "Gmail: InsightsSources label and sender searches (Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare) returned no messages in the past five days; RSS sources used instead.",
+          "Healthcare Brew RSS had no new items after Dec. 17.",
+          "Hospitalogy, Fierce Healthcare and Modern Healthcare were not fetched because they refused automated access in prior runs.",
+          "STAT+ stories on the HHS confirmations, FDA IND rule, Neprash Q&A, psychedelics and dementia prevention were paywalled beyond their openings and are marked medium confidence; the health package item was verified against Politico, The Hill and Senate releases. The Elucid item relies on a short MedCity summary and is marked medium confidence."
+        ]
+      },
+      "run_notes": "31 items cover developments reported from the afternoon of Dec. 18 through the morning of Dec. 21 (weekend window). Checked against the prior 30 editions for repeats: the extenders item follows the Dec. 16 House-passage item with final Senate action; the star-ratings item updates the Dec. 2 tracker (18 to 20 plaintiffs); the work-requirements item is consistent with the Nov. 16 enforcement delay; the ACCV and Kennedy measles items are separate from the Dec. 17 CDC measles plan; the Jefferson ambient AI item is separate from prior Abridge and OHSU scribe items. Excluded as already covered: Novo Glemway approval and pricing (Dec. 18), HRSA 340B STD/TB clinic change (Dec. 18), Gallup single-payer poll (Dec. 17), UnitedHealth PBM restructuring (Dec. 17; MedCity analysis screened), Anthropic Claude biology conjectures and JAMA Havana syndrome note (screened Dec. 18). Screened but not itemized: Becker's payer community investments list, New Hampshire compliance officer hire, Bean $15 million childhood obesity seed, KFF NEC family feature, KFF year-in-review podcast, MedCity kratom and screening opinion pieces, sponsored MedCity and MedPage content, MedPage opinion and podcasts, BioPharma Dive VC chart, STAT letters, Pharmalittle and Up and Down the Ladder roundups, STAT opinion on medical school DEI funding and prison medical aid in dying.",
+      "editorial_buckets": [
+        {
+          "name": "Policy, Payment, and Regulation",
+          "synthesis": "Congress sent Trump a health package that funds physician pay, health centers and rural programs through 2027, codifies price transparency and bans Medicaid PBM spread pricing, while 340B rebates, insulin and surprise billing wait for 2027. The Senate also confirmed a new HHS leadership tier, including the surgeon general and ASPR. CMS is tightening oversight through MA fines and $42 billion in claimed integrity savings, and California is suing over $2.26 billion in deferred Medicaid funds. Vaccine policy shifted again as skeptics took over the vaccine injury compensation panel.",
+          "items": [
+            {
+              "item_id": "2026-12-21-congress-clears-health-care-extenders-act",
+              "canonical_topic": "congress-clears-health-care-extenders-act",
+              "duplicate_group": "year-end-health-package",
+              "priority_score": 10,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-20T19:56:00Z"
+                },
+                {
+                  "source": "Politico",
+                  "url": "https://www.politico.com/news/2026/12/20/bipartisan-health-bill-doctors-pbms-biosimilars-01222187",
+                  "source_type": "web",
+                  "published_at": "2026-12-20T12:00:00Z"
+                },
+                {
+                  "source": "Senate Finance Committee",
+                  "url": "https://www.finance.senate.gov/chairmans-news/finance-help-committee-leaders-applaud-senate-passage-of-bipartisan-health-care-reforms/",
+                  "source_type": "primary",
+                  "published_at": "2026-12-20T12:00:00Z"
+                },
+                {
+                  "source": "The Hill",
+                  "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+                  "source_type": "web",
+                  "published_at": "2026-12-20T12:00:00Z"
+                }
+              ],
+              "title": "Congress clears the Health Care Extenders and Improvement Act, sending physician pay relief, price transparency and Medicaid PBM reform to Trump",
+              "summary": "The Senate passed the package by voice vote early Dec. 20 after Sens. Josh Hawley and Rick Scott dropped their holds; the House had passed it 358-6 on Dec. 14. Politico reports it nets about $4 billion for Medicare physician payments, undoing a 2.3% cut in 2027, and extends the 3% bonus for clinicians in alternative payment models. It codifies hospital and health plan price transparency, bans PBM spread pricing in Medicaid, streamlines Medicare Advantage prior authorization, lets Medicare pay pharmacists to test and treat flu, RSV, strep and COVID-19, funds 300-plus GME slots, and delays Medicaid DSH cuts and a 15% lab-fee cut. Community health centers and other extenders run through 2027. Left out: a $35 commercial insulin cap, a No Surprises Act overhaul and a delay of the 340B rebate change.",
+              "strategic_implication": "The bill replaces a March 31 cliff with a full-year runway, so 2027 physician, FQHC and rural budgets can be finalized with more certainty. Price transparency moves from regulation to statute with penalties, raising compliance stakes for hospitals and plans. The omissions set the 2027 agenda: 340B rebates, insulin and surprise billing will return under a Democratic House.",
+              "confidence": "high",
+              "tags": [
+                "congress",
+                "extenders",
+                "physician-fee-schedule",
+                "price-transparency",
+                "pbm",
+                "medicaid",
+                "community-health-centers"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-senate-confirms-saphier-klomp-bai-kaufman-hhs",
+              "canonical_topic": "senate-confirms-saphier-klomp-bai-kaufman-hhs",
+              "duplicate_group": "hhs-leadership",
+              "priority_score": 7,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-20T19:56:00Z"
+                }
+              ],
+              "title": "Senate confirms Nicole Saphier as surgeon general and installs a new HHS leadership tier, including ASPR Sean Kaufman",
+              "summary": "In a block of more than 100 nominees approved around 1 a.m. Dec. 20, the Senate confirmed Memorial Sloan Kettering radiologist Nicole Saphier as surgeon general, Chris Klomp as HHS deputy secretary and Ge Bai as an assistant secretary. It also confirmed Sean Kaufman as Assistant Secretary for Preparedness and Response, Timothy Westlake as Assistant Secretary for Mental Health and Substance Use, and Mary Lazare as Assistant Secretary for Aging.",
+              "strategic_implication": "Klomp's move from running Medicare to the No. 2 HHS job and Bai's price-transparency background signal continuity in payment and transparency policy. A Senate-confirmed ASPR matters for hospital preparedness grants, the Strategic National Stockpile and the ongoing Ebola response heading into 2027.",
+              "confidence": "medium",
+              "tags": [
+                "hhs",
+                "surgeon-general",
+                "aspr",
+                "nominations",
+                "leadership"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-california-sues-cms-2-26b-medicaid-ihss-deferral",
+              "canonical_topic": "california-sues-cms-2-26b-medicaid-ihss-deferral",
+              "duplicate_group": "federal-state-medicaid-conflict",
+              "priority_score": 8,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/legal/california-sues-trump-administration-over-2-26b-medicaid-freeze/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T15:34:00Z"
+                },
+                {
+                  "source": "Healthcare Dive",
+                  "url": "https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T16:25:00Z"
+                }
+              ],
+              "title": "California sues CMS over $2.26 billion in deferred Medicaid funds for its In-Home Supportive Services program",
+              "summary": "Attorney General Rob Bonta filed suit Dec. 17 in federal court in Northern California, naming CMS Administrator Mehmet Oz and HHS Secretary Robert F. Kennedy Jr. CMS deferred about $1.3 billion in May, $628 million in July and more than $1.2 billion in October; California says each quarterly deferral is on its own the largest in CMS history. About $2.26 billion is tied to what the state calls unexplained concerns, including IHSS growth that CMS flagged as statistical outliers. IHSS serves about 900,000 older, blind or disabled Californians, and the state says each person kept out of a nursing facility saves about $100,000 a year. The state calls the deferrals political retribution.",
+              "strategic_implication": "Deferrals are becoming a cash-flow lever separate from rulemaking. States with fast-growing home and community-based services programs should expect claim-level scrutiny, and providers dependent on state Medicaid payments, including home care agencies, should stress-test for delayed federal match.",
+              "confidence": "high",
+              "tags": [
+                "medicaid",
+                "california",
+                "hcbs",
+                "cms",
+                "litigation"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-cms-fines-unitedhealth-2m-ma-out-of-pocket-violations",
+              "canonical_topic": "cms-fines-unitedhealth-2m-ma-out-of-pocket-violations",
+              "duplicate_group": "ma-oversight",
+              "priority_score": 7,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/payer/medicare-advantage/cms-fines-unitedhealth-2m-6-other-payers-for-medicare-advantage-violations/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T16:30:00Z"
+                }
+              ],
+              "title": "CMS fines UnitedHealth $2 million and six other MA plans for charging members past out-of-pocket limits",
+              "summary": "The seven penalties, issued Dec. 17, stem from audits of plan year 2023. CMS said UnitedHealth's failure was 'not an isolated processing error but reflects systemic defects' in out-of-pocket monitoring: its weekly report missed claims from new processing segments and late prior-year claims, no one owned the report, and multi-line claims were checked line by line rather than in total, so gaps ran from November 2023 to May 2025. Elevance was fined $118,524, partly because a PBM coded out-of-pocket amounts as deductibles, and UPMC $92,123 over manual claims review.",
+              "strategic_implication": "Out-of-pocket accumulator accuracy is now an enforcement target, not a back-office detail. Plans should audit accumulator logic across PBM and medical feeds; providers and patient financial counselors can use these findings when members report cost-sharing past their maximum.",
+              "confidence": "high",
+              "tags": [
+                "medicare-advantage",
+                "cms",
+                "enforcement",
+                "unitedhealth",
+                "cost-sharing"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-cms-42b-medicare-program-integrity-savings-fy2025",
+              "canonical_topic": "cms-42b-medicare-program-integrity-savings-fy2025",
+              "duplicate_group": "program-integrity",
+              "priority_score": 7,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/policy-updates/cms-estimates-42b-in-medicare-savings-from-program-integrity-efforts/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T15:50:00Z"
+                }
+              ],
+              "title": "CMS claims $42 billion in fiscal 2025 Medicare program integrity savings, more than half from eight DME suppliers",
+              "summary": "A Dec. 18 HHS ASPE report puts the return at $22 for every $1 of program integrity funding, up from $15, on $1.9 billion in funding. Only about $5.9 billion was cash recovered; about $25 billion is projected cost avoidance, nearly all from billing revocations, and $22.3 billion (53%) traces to actions against eight durable medical equipment suppliers. Full revocations rose to about 3,000 from 2,300 and payment suspensions to about 500 from 300. Savings were $26 billion in fiscal 2024.",
+              "strategic_implication": "The headline is inflated by projections from a handful of DME revocations, but the enforcement trend is real and supports CMS's proposed anti-fraud rule targeting about $90 billion over a decade. Expect more revocations and suspensions in DME, labs and home health in 2027; strong enrollment and documentation hygiene is the best defense.",
+              "confidence": "high",
+              "tags": [
+                "program-integrity",
+                "fraud",
+                "cms",
+                "dme",
+                "medicare"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-medicaid-work-requirements-volunteering-option-limits",
+              "canonical_topic": "medicaid-work-requirements-volunteering-option-limits",
+              "duplicate_group": "medicaid-work-requirements",
+              "priority_score": 7,
+              "primary_source": "MedPage Today",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124356",
+                  "source_type": "rss",
+                  "published_at": "2026-12-20T20:00:00Z"
+                }
+              ],
+              "title": "Volunteering counts toward Medicaid work requirements starting next month, but nonprofits warn it will not prevent mass coverage loss",
+              "summary": "The Associated Press report notes the rules take effect next month for about 20 million people in 43 states and D.C., requiring 80 hours a month of work, volunteering or half-time school, with exemptions. CBO estimates more than 5 million could still lose coverage. More than 30 states will use an optional six-month period in which requirements apply but noncompliant enrollees need not be dropped, consistent with the July 1, 2027 enforcement delay. Nonprofits in Montana, one of four early states, and New York report confusion over what counts as volunteering (informal help to a neighbor does not), scarce rural opportunities, and limited capacity to verify hours.",
+              "strategic_implication": "The six-month grace period moves the coverage cliff to mid-2027, giving hospitals and FQHCs a window to build enrollment and verification support. Partnering with community volunteer organizations on hour documentation may become a practical retention tool, especially in rural markets.",
+              "confidence": "high",
+              "tags": [
+                "medicaid",
+                "work-requirements",
+                "coverage",
+                "rural",
+                "states"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-accv-elects-vaccine-skeptic-leaders-vicp",
+              "canonical_topic": "accv-elects-vaccine-skeptic-leaders-vicp",
+              "duplicate_group": "vaccine-policy",
+              "priority_score": 8,
+              "primary_source": "MedPage Today",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/infectiousdisease/vaccines/124360",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T22:43:00Z"
+                }
+              ],
+              "title": "Federal vaccine injury compensation advisory panel elects two vaccine skeptics as its leaders",
+              "summary": "Meeting in four back-to-back sessions Dec. 17, the five new members of HHS's Advisory Commission on Childhood Vaccines unanimously elected Theresa Wrangham of the National Vaccine Information Center as chair and pediatrician Lawrence Palevsky, who has called vaccines 'poison,' as vice chair. The ACCV advises the HHS secretary on the Vaccine Injury Compensation Program and changes to the Vaccine Injury Table; four of nine seats are vacant. Commenters warned the panel may consider adding autism to the table and noted the agenda was posted only the day of the meeting.",
+              "strategic_implication": "Changes to the Vaccine Injury Table could raise claims against the VICP trust fund and, experts warn, push manufacturers out of the U.S. market. Health systems and pediatric practices should plan for added hesitancy and supply-risk scenarios alongside the measles response.",
+              "confidence": "high",
+              "tags": [
+                "vaccines",
+                "vicp",
+                "hhs",
+                "public-health",
+                "vaccine-policy"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-fda-proposed-ind-rule-trialblazer-pilot",
+              "canonical_topic": "fda-proposed-ind-rule-trialblazer-pilot",
+              "duplicate_group": "fda-regulation",
+              "priority_score": 6,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T17:21:00Z"
+                }
+              ],
+              "title": "FDA proposes rule to speed the Investigational New Drug pathway and names nine companies in a trial-acceleration pilot",
+              "summary": "The proposed rule, part of HHS's Operation TrialBlazer launched in June, updates IND regulations that govern shipping unapproved drugs and starting trials. A separate pilot with nine companies aims to cut early-stage development timelines by six to 12 months. CDER Director Michael Davis said the changes should reduce regulatory uncertainty and improve trial access for participants.",
+              "strategic_implication": "Faster IND starts benefit academic medical centers and community research sites that compete for early-phase trials. Research leaders should watch the comment period for changes to sponsor obligations and site requirements.",
+              "confidence": "medium",
+              "tags": [
+                "fda",
+                "clinical-trials",
+                "ind",
+                "drug-development"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Digital Health and AI",
+          "synthesis": "OhioHealth's 3 million-person notice and Kern Medical's help-desk impersonation breach show vendor and social-engineering risk. Elevance's Epic certification promises fewer documentation denials through payer access to EHR data. Jefferson's ambient AI study shows real gains concentrated among a minority of active users, and researchers and employers are asking whether clinical AI raises costs.",
+          "items": [
+            {
+              "item_id": "2026-12-21-ohiohealth-3-million-data-breach-notification",
+              "canonical_topic": "ohiohealth-3-million-data-breach-notification",
+              "duplicate_group": "health-data-breaches",
+              "priority_score": 8,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/ohiohealth-notifies-3-million-patients-providers-of-data-breach/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:33:00Z"
+                }
+              ],
+              "title": "OhioHealth notifies about 3 million patients and clinicians that data was copied in a July intrusion that also hit a business associate",
+              "summary": "The Columbus system detected suspicious activity July 22; an intruder accessed its systems and an unnamed business associate's between July 20 and 24. OhioHealth confirmed Nov. 2 that personal data was involved and announced notifications Dec. 18. Exposed data may include names, birth dates, Social Security numbers, provider names, medical record numbers and, for some, clinical information. Care was not disrupted. OhioHealth reported $7.4 billion in fiscal 2026 operating revenue.",
+              "strategic_implication": "The five-month gap between detection and notification shows how long eligibility review takes once a vendor is involved. Including physicians and APPs widens the exposure to the workforce. Boards should test vendor-incident playbooks, notification readiness and identity-protection costs, not only ransomware recovery.",
+              "confidence": "high",
+              "tags": [
+                "cybersecurity",
+                "data-breach",
+                "third-party-risk",
+                "ohio"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-kern-medical-social-engineering-breach-286000",
+              "canonical_topic": "kern-medical-social-engineering-breach-286000",
+              "duplicate_group": "health-data-breaches",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/kern-medical-data-breach-affects-286000-after-caller-posed-as-it/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:40:00Z"
+                }
+              ],
+              "title": "Kern Medical breach affecting 286,645 began with a caller posing as IT who talked an employee into changing login security",
+              "summary": "Files used for financial, grant and regulatory reporting were copied Sept. 16-17 from one employee's Microsoft 365 account after a social-engineering call. Data may include names, addresses, birth dates, medical record numbers, dates of service and insurance details; one version of the notice also lists Social Security numbers. Kern Medical, a 222-bed teaching hospital and the only advanced trauma center between Fresno and Los Angeles, plans more training and stronger authentication.",
+              "strategic_implication": "Help-desk impersonation keeps beating MFA when staff can be talked into changing settings. Reporting files that aggregate patient data across the system should get the same access controls as the EHR.",
+              "confidence": "high",
+              "tags": [
+                "cybersecurity",
+                "social-engineering",
+                "data-breach",
+                "california"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-elevance-epic-blue-ribbon-183-health-systems",
+              "canonical_topic": "elevance-epic-blue-ribbon-183-health-systems",
+              "duplicate_group": "payer-provider-interoperability",
+              "priority_score": 7,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/payer/elevance-targets-faster-data-exchange-with-183-more-health-systems/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:34:00Z"
+                }
+              ],
+              "title": "Elevance earns Epic 'Blue Ribbon' payer certification, opening faster clinical data exchange with 183 more health systems",
+              "summary": "Elevance joins Humana and Florida-based Health First Health Plans as the only payers with the certification, which took nearly four years. Epic will notify 183 more systems, representing about 3.2 million net new members, of Elevance's status, replacing one-at-a-time setup; Elevance already connects with about 160 systems through Epic. The insurer receives clinical data on about 28 million of its roughly 44 million members and says systems using its Health OS for inpatient concurrent review saw nearly 80% fewer denials tied to insufficient clinical information.",
+              "strategic_implication": "Payer access to EHR data is becoming the route to faster authorizations and fewer documentation denials. Systems should weigh these gains against data-governance terms and how payers may use the same data in clinical validation audits.",
+              "confidence": "high",
+              "tags": [
+                "interoperability",
+                "epic",
+                "elevance",
+                "prior-authorization",
+                "denials"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-jefferson-ambient-ai-gains-concentrated-active-users",
+              "canonical_topic": "jefferson-ambient-ai-gains-concentrated-active-users",
+              "duplicate_group": "ambient-ai-documentation",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/ambient-ai-is-buying-back-clinician-time-does-it-work-where-surgeons-lose-theirs/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:19:00Z"
+                }
+              ],
+              "title": "Jefferson's enterprise ambient AI study shows real time savings, but only about 1 in 8 licensed clinicians met the usage threshold",
+              "summary": "The NEJM Catalyst analysis covered 5,234 provisioned clinicians and 283,028 ambulatory encounters in the second half of 2025; 1,802 were active users and 637 met the threshold for the documentation analysis. After-hours documentation fell 8.9% to 16.6% and time to chart closure 25.3% to 39.3%. Advanced practice clinicians saved 9.9 minutes a day versus 3.8 for physicians. The observational, Jefferson-authored study did not assess note accuracy or safety; Jefferson licenses Abridge, which had no role in the study.",
+              "strategic_implication": "Return on ambient AI depends on adoption, not seat count. Systems should budget for specialty-specific workflows (surgery and procedural areas are underserved) and track utilization per license before expanding contracts.",
+              "confidence": "high",
+              "tags": [
+                "ambient-ai",
+                "documentation",
+                "clinician-burnout",
+                "abridge",
+                "roi"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-neprash-clinical-ai-health-spending-research",
+              "canonical_topic": "neprash-clinical-ai-health-spending-research",
+              "duplicate_group": "ai-cost-impact",
+              "priority_score": 5,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T09:30:00Z"
+                }
+              ],
+              "title": "Health economist Hannah Neprash is tracking whether Medicare-paid clinical AI raises or lowers spending",
+              "summary": "In a STAT+ Q&A, the University of Minnesota researcher describes studying how payment policy shapes AI adoption, noting Medicare began paying for some AI triage tools around 2020. She argues the biggest spending lever is on the provider side rather than patients. The full interview is paywalled.",
+              "strategic_implication": "The Business Group on Health also expects AI-driven documentation and coding to raise billed costs in 2027. Providers should expect payers and CMS to scrutinize AI-linked coding intensity and separately billed AI services.",
+              "confidence": "medium",
+              "tags": [
+                "ai",
+                "health-economics",
+                "medicare",
+                "coding-intensity"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-elucid-80m-series-d-ai-cardiac-imaging",
+              "canonical_topic": "elucid-80m-series-d-ai-cardiac-imaging",
+              "duplicate_group": "ai-imaging-investment",
+              "priority_score": 5,
+              "primary_source": "MedCity News",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "MedCity News",
+                  "url": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-20T14:08:00Z"
+                }
+              ],
+              "title": "Elucid raises an upsized $80 million Series D, backed by GE Healthcare, to commercialize AI plaque and FFR imaging",
+              "summary": "The medtech company's round, led by increased investments from GE Healthcare and IAG Capital Partners, will fund commercialization of its FFR-IQ platform, an AI tool that analyzes coronary CT imaging to detect cardiovascular risk earlier.",
+              "strategic_implication": "Following STAT's Dec. 17 look at AI-FFR-CT costs, imaging vendors are scaling these tools ahead of settled reimbursement. Cardiology service lines should evaluate them against payment rules and downstream catheterization volume.",
+              "confidence": "medium",
+              "tags": [
+                "ai",
+                "cardiology",
+                "imaging",
+                "funding",
+                "medtech"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-great-ai-audit-research-integrity-skeptics",
+              "canonical_topic": "great-ai-audit-research-integrity-skeptics",
+              "duplicate_group": "research-integrity",
+              "priority_score": 5,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T09:30:00Z"
+                }
+              ],
+              "title": "Critics use the 'Great AI Audit' of more than 13,000 flagged papers to fuel public doubt about science",
+              "summary": "STAT reports that AI-enabled sleuths combing millions of papers have flagged more than 13,000 studies with allegedly questionable methods or data, according to one tracker. Some online voices are using the findings to claim the scientific enterprise is crumbling, while the flags themselves have not all been verified.",
+              "strategic_implication": "Academic medical centers should expect AI-driven scrutiny of their faculty's publications and prepare research-integrity offices to triage allegations quickly and publicly. The trend also feeds the trust deficit public health communicators already face.",
+              "confidence": "medium",
+              "tags": [
+                "research-integrity",
+                "ai",
+                "academic-medicine",
+                "public-trust"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Market and Industry Signals",
+          "synthesis": "MA star-ratings litigation has grown to 20 plaintiffs and more than $4.3 billion, and employers face a 9.5% cost trend after three years of missed forecasts. Credit upgrades are concentrating among market leaders, year-end payer contracts are settling one at a time, and biotech capital is moving from gene therapy to AI-enabled small molecules. The Mangione sentence closes a federal chapter on insurer security.",
+          "items": [
+            {
+              "item_id": "2026-12-21-ma-star-ratings-lawsuits-20-plans-4-3b",
+              "canonical_topic": "ma-star-ratings-lawsuits-20-plans-4-3b",
+              "duplicate_group": "ma-star-ratings-litigation",
+              "priority_score": 8,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T19:24:00Z"
+                }
+              ],
+              "title": "At least 20 insurers are now suing CMS over 2027 MA star ratings, claiming $4.3 billion-plus in lost bonuses",
+              "summary": "Up from 18 at the start of December, the plaintiffs argue CMS used quality measures never adopted through rulemaking. Recent filers include Universal Health Services' Prominence Health Plan, which challenges 19 measures across Nevada and Texas contracts serving about 49,000 members. Prominence and Zing Health argue CMS's November memo, warning a court win could lower a plaintiff's other contract ratings, punishes insurers for suing and violates the First Amendment. A Georgia court ruled in May that CMS improperly included 20 measures in Clover Health's 2026 rating.",
+              "strategic_implication": "Litigation is becoming a standard part of MA revenue planning, and court-ordered recalculations make 2027 bonus revenue hard to predict. Providers in MA value-based contracts tied to star performance should model shared-savings volatility.",
+              "confidence": "high",
+              "tags": [
+                "medicare-advantage",
+                "star-ratings",
+                "litigation",
+                "quality-bonus"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-bgh-2027-employer-cost-trend-9-5-percent-volatility",
+              "canonical_topic": "bgh-2027-employer-cost-trend-9-5-percent-volatility",
+              "duplicate_group": "employer-health-costs",
+              "priority_score": 8,
+              "primary_source": "Healthcare Dive",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Healthcare Dive",
+                  "url": "https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T18:00:00Z"
+                }
+              ],
+              "title": "Business Group on Health projects a 9.5% median employer cost trend for 2027, after employers missed forecasts three years running",
+              "summary": "BGH says 'persistent volatility has changed the game plan': the median trend is 9.5% before plan changes and 9% after, and projections have risen over the past year. A separate report puts average costs above $19,000 per employee in 2027. BGH cites pharmacy costs, AI-driven documentation and coding that raise billing, and policy shifts after the midterms, and urges employers to demand more transparency and accountability from vendors and start 2028 planning in January.",
+              "strategic_implication": "Employers are moving from cost-shifting toward vendor, network and site-of-care disruption. Health systems negotiating direct contracts or narrow networks should arrive with quality and total-cost data; coding intensity linked to AI scribes will face employer pushback.",
+              "confidence": "high",
+              "tags": [
+                "employer-benefits",
+                "cost-trend",
+                "pharmacy",
+                "ai",
+                "affordability"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-health-system-credit-upgrades-32-in-2026",
+              "canonical_topic": "health-system-credit-upgrades-32-in-2026",
+              "duplicate_group": "health-system-credit",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/finance/21-health-systems-with-credit-rating-upgrades/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T22:09:00Z"
+                }
+              ],
+              "title": "Becker's counts 32 health system credit upgrades from Fitch and Moody's in 2026, including Florida's Broward Health",
+              "summary": "Upgrades include Broward Health to A2 (positive outlook), Children's Nebraska to AA, Erlanger and Essentia to A, Christ Hospital to A2 and Community Health Systems to Caa1 after deleveraging. Rating agencies cited dominant market share, completed expansions, liquidity and sustained operating improvement. Essentia's upgrade comes ahead of its planned Jan. 1 combination with HealthPartners.",
+              "strategic_implication": "Credit strength is concentrating among market leaders even as median margins fell to 1.4% in October. A widening gap gives strong systems cheaper capital for ambulatory build-outs and acquisitions while weaker peers face Medicaid and exchange headwinds.",
+              "confidence": "high",
+              "tags": [
+                "credit-ratings",
+                "hospital-finance",
+                "fitch",
+                "moodys",
+                "florida"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-jefferson-highmark-three-year-deal-ibx-talks-continue",
+              "canonical_topic": "jefferson-highmark-three-year-deal-ibx-talks-continue",
+              "duplicate_group": "payer-provider-contracting",
+              "priority_score": 6,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/contracting/jefferson-highmark-reach-3-year-agreement-to-keep-system-in-network/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T16:30:00Z"
+                }
+              ],
+              "title": "Jefferson and Highmark reach a three-year in-network deal; Independence Blue Cross talks remain open before Dec. 31",
+              "summary": "The agreement, pending Pennsylvania Insurance Department approval, keeps Jefferson and Lehigh Valley Health Network in network for Highmark's ACA, CHIP, employer, FEP and MA members through 2029. Independence Blue Cross said it serves 'substantially more members in this region' and that its rates have greater market impact.",
+              "strategic_implication": "Year-end contract fights are resolving one payer at a time, and Independence's public framing previews a rate-pressure argument against dominant systems. Philadelphia employers should prepare members for possible disruption notices.",
+              "confidence": "high",
+              "tags": [
+                "payer-contracting",
+                "jefferson",
+                "highmark",
+                "independence-blue-cross",
+                "pennsylvania"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-mangione-sentenced-35-years-unitedhealthcare-ceo",
+              "canonical_topic": "mangione-sentenced-35-years-unitedhealthcare-ceo",
+              "duplicate_group": "insurer-security",
+              "priority_score": 6,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T22:16:00Z"
+                },
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/payer/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:57:00Z"
+                }
+              ],
+              "title": "Luigi Mangione sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson",
+              "summary": "U.S. District Judge Margaret Garnett imposed a 425-month sentence Dec. 18, above the 24-to-30-year guideline she called 'insufficient,' after Mangione pleaded guilty in August to federal stalking charges. He must serve at least 85%. Mangione apologized and called the hero narrative 'completely backward.' The Thompson family called the sentence inadequate and noted state proceedings remain.",
+              "strategic_implication": "The case closes a federal chapter but not the public anger at insurers it exposed. Payers and providers should keep executive protection and threat monitoring in place, especially around high-profile events and coverage changes in 2027.",
+              "confidence": "high",
+              "tags": [
+                "unitedhealthcare",
+                "executive-security",
+                "public-trust",
+                "legal"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-tenaya-eyepoint-restructure-terray-157m",
+              "canonical_topic": "tenaya-eyepoint-restructure-terray-157m",
+              "duplicate_group": "biotech-capital",
+              "priority_score": 5,
+              "primary_source": "BioPharma Dive",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "BioPharma Dive",
+                  "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T15:13:00Z"
+                }
+              ],
+              "title": "Tenaya seeks partners for gene therapies, EyePoint cuts 59% more staff, and AI drug developer Terray raises $157 million",
+              "summary": "Tenaya will look for partners to fund pivotal development of two cardiomyopathy gene therapies and shift to an HDAC inhibitor; two top executives resigned. EyePoint will cut another 59% of staff after halving its workforce in October, saving about $45 million a year. Terray's Series C, with Nvidia participating, funds its AI small-molecule platform. Merck said its PCSK9 pill Lipfendra plus rosuvastatin met all goals in a late-stage trial, and Pfizer expanded its Novavax adjuvant license for $30 million up front.",
+              "strategic_implication": "Capital is moving away from costly gene therapy toward AI-enabled small molecules. Health systems with gene therapy centers of excellence should expect fewer late-stage programs and slower pipelines in rare cardiomyopathies.",
+              "confidence": "high",
+              "tags": [
+                "biotech",
+                "gene-therapy",
+                "layoffs",
+                "ai-drug-discovery",
+                "funding"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Provider Operations",
+          "synthesis": "Florida's urban trauma centers face lower Medicaid revenue, more uninsured patients and property-tax cuts at once, while Sutter is betting $400 million that outpatient access is a quality metric. CEOs rank 340B, Medicaid and administrative burden as top 2027 concerns, and a $335,000 Blue plan denial shows the cross-state claims risk providers still absorb.",
+          "items": [
+            {
+              "item_id": "2026-12-21-florida-safety-net-hospitals-gunshot-care-costs",
+              "canonical_topic": "florida-safety-net-hospitals-gunshot-care-costs",
+              "duplicate_group": "safety-net-finance",
+              "priority_score": 8,
+              "primary_source": "KFF Health News",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "KFF Health News",
+                  "url": "https://kffhealthnews.org/public-health/gun-violence-florida-hospitals-finances-medicaid-expansion-cuts/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T10:00:00Z"
+                }
+              ],
+              "title": "Florida hospitals provided about $868 million in gunshot-wound care over seven years as Medicaid cuts, ACA subsidy loss and property-tax cuts converge",
+              "summary": "A Trace and KFF Health News analysis of 2018-2024 state billing data found about $124 million a year in care (2026 dollars). Medicaid paid about $311 million (36%), and uninsured patients made up about 4 in 10 visits and 25% of costs. Jackson Memorial provided the most, about $123 million, nearly half paid by Medicaid; UF Health Jacksonville, Orlando Regional, St. Mary's in West Palm Beach and Tampa General also led for Medicaid gunshot patients. Experts warn of service cuts and possible closures; the OBBBA's $50 billion rural fund has no urban safety-net equivalent.",
+              "strategic_implication": "Florida's urban trauma centers face lower Medicaid revenue, more uninsured patients and less local tax support at once. Tampa Bay and South Florida leaders should quantify trauma and violence-intervention exposure now and press for county and state backstops before 2027 budgets lock in.",
+              "confidence": "high",
+              "tags": [
+                "florida",
+                "safety-net",
+                "trauma",
+                "gun-violence",
+                "medicaid",
+                "uncompensated-care"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-sutter-400m-walnut-creek-outpatient-access-hub",
+              "canonical_topic": "sutter-400m-walnut-creek-outpatient-access-hub",
+              "duplicate_group": "ambulatory-expansion",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/care-coordination/why-sutter-health-views-access-as-a-quality-metric/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T22:12:00Z"
+                }
+              ],
+              "title": "Sutter Health is spending $400 million to turn an insurer's headquarters into a major East Bay outpatient hub, framing access as quality",
+              "summary": "The Sutter Care Complex in a 241,798-square-foot CSAA Insurance Group building in Walnut Creek, Calif., will include an ASC with four ORs and four procedure rooms, imaging, lab, pharmacy and urgent care, opening as early as fall 2028. Sutter has added or improved 80 ambulatory sites in three to four years, serving more than 400,000 additional patients. CMO Rob Nordgren said timely access 'is best quality of care.'",
+              "strategic_implication": "Converting vacant office space is a faster, cheaper route to ambulatory capacity than new construction. Measuring access as a quality metric gives boards a way to justify outpatient capital against inpatient demands.",
+              "confidence": "high",
+              "tags": [
+                "ambulatory",
+                "access",
+                "sutter",
+                "asc",
+                "capital"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-health-system-ceos-2027-policy-wish-list",
+              "canonical_topic": "health-system-ceos-2027-policy-wish-list",
+              "duplicate_group": "2027-policy-outlook",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/hospital-management-administration/ceos-healthcare-policy-wish-list-for-2027/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:45:00Z"
+                }
+              ],
+              "title": "Hospital CEOs' 2027 priorities: protect 340B, limit Medicaid fallout and cut payment red tape",
+              "summary": "Becker's asked the CEOs of Dartmouth Health, MultiCare, Owensboro Health, Emory Healthcare and Trinity Health what a bipartisan one-page health policy would include. Dartmouth's Joanne Conroy put 340B first, citing its role in funding pediatrics, obstetrics and behavioral health, as Medicare 340B drug payment drops to ASP minus 28% and a rebate pilot begins Jan. 1.",
+              "strategic_implication": "The extenders law did not delay the 340B rebate change, so the Jan. 1 cash-flow hit from the rebate pilot and the payment cut is still coming. CFOs should model 340B margin compression alongside Medicaid work-requirement losses for 2027.",
+              "confidence": "high",
+              "tags": [
+                "340b",
+                "medicaid",
+                "administrative-burden",
+                "hospital-leadership",
+                "policy"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-kff-bill-of-month-335k-heart-surgery-blue-plans",
+              "canonical_topic": "kff-bill-of-month-335k-heart-surgery-blue-plans",
+              "duplicate_group": "claims-denials",
+              "priority_score": 6,
+              "primary_source": "KFF Health News",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "KFF Health News",
+                  "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T10:00:00Z"
+                }
+              ],
+              "title": "Anthem NH denied a toddler's $335,000 in-network heart surgery over a missing PCP record, reversing only after KFF Health News asked",
+              "summary": "A Vermont family covered through a New Hampshire employer received an explanation of benefits in June 2026 showing $335,206.74 owed for 2025 surgery at Boston Children's, which was in network and preauthorized. Elevance's Anthem plan later paid $170,288 after $164,095 in discounts, leaving $823.76, then denied another $13,348 on the same grounds before reversing again. Experts cited the complexity of 33 Blue plans handling cross-state care.",
+              "strategic_implication": "Cross-plan Blue claims remain a denial risk for border-region providers. Revenue cycle teams should escalate BlueCard denials that cite PCP-assignment rules early, and the case adds to pressure on payer denial practices.",
+              "confidence": "high",
+              "tags": [
+                "denials",
+                "bluecard",
+                "elevance",
+                "pediatrics",
+                "revenue-cycle"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-north-shore-health-ceo-departs-critical-access",
+              "canonical_topic": "north-shore-health-ceo-departs-critical-access",
+              "duplicate_group": "rural-leadership",
+              "priority_score": 4,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/hospital-executive-moves/minnesota-hospital-ceo-to-depart-after-16-years/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T20:58:00Z"
+                }
+              ],
+              "title": "North Shore Health CEO Kimber Wraalstad will step down in July after 16 years leading the Minnesota critical access system",
+              "summary": "Wraalstad will serve through July 2 and may help with the transition. Grand Marais-based North Shore Health, part of the Cook County Hospital District, includes a critical access hospital, skilled nursing facility and home health agency.",
+              "strategic_implication": "Long-tenured rural CEOs are retiring just as rural transformation funds and Medicaid changes require new strategy. Rural boards should start succession planning early, since experienced candidates are scarce.",
+              "confidence": "high",
+              "tags": [
+                "rural-health",
+                "critical-access",
+                "leadership",
+                "succession"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Workforce & Clinical Practice",
+          "synthesis": "CDC is rehiring about 250 staff under a settlement but losing its principal deputy during an Ebola response, while Kennedy's mixed measles messaging adds to clinicians' vaccine-confidence work. Clinically, 2027 may bring the first psychedelic approvals, montelukast's sleep risks in toddlers are better documented, and paid dementia-prevention programs are growing.",
+          "items": [
+            {
+              "item_id": "2026-12-21-cdc-reinstates-250-slovenski-steps-down",
+              "canonical_topic": "cdc-reinstates-250-slovenski-steps-down",
+              "duplicate_group": "cdc-workforce",
+              "priority_score": 8,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/hospital-management-administration/top-cdc-deputy-steps-down-as-agency-reinstates-250-workers/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T21:43:00Z"
+                },
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T15:27:00Z"
+                }
+              ],
+              "title": "CDC returns about 250 employees from leave under a settlement as its principal deputy director steps down",
+              "summary": "Sean Slovenski, principal deputy director and COO since April and a key figure in rebuilding CDC staff, moved to a part-time strategic planning role; Henry Walke is acting principal deputy, Athalia Christie leads the Office of Readiness and Response, and Satish Pillai became incident manager for the 2026 Ebola response. The returning staff, in chronic disease, birth defects and HIV/STD/TB centers, were kept on leave under a court injunction; the Dec. 14 settlement does not reinstate already-finalized separations but gives laid-off staff hiring preference. CDC has lost about 30% of its workforce since last year.",
+              "strategic_implication": "Leadership turnover and acting appointments in readiness roles during an active Ebola response and a measles resurgence increase uncertainty for state and local partners. Health departments should not assume restored CDC technical-assistance capacity in early 2027.",
+              "confidence": "high",
+              "tags": [
+                "cdc",
+                "public-health-workforce",
+                "ebola",
+                "leadership",
+                "preparedness"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-rfk-jr-measles-vaccine-safety-claim-western-governors",
+              "canonical_topic": "rfk-jr-measles-vaccine-safety-claim-western-governors",
+              "duplicate_group": "vaccine-policy",
+              "priority_score": 6,
+              "primary_source": "KFF Health News",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "KFF Health News",
+                  "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T10:00:00Z"
+                }
+              ],
+              "title": "Kennedy tells Western governors the measles vaccine works but its safety is unclear, prompting a clash with New Mexico's governor",
+              "summary": "At the Western Governors' Association meeting on Oahu, Kennedy answered Hawaii Gov. Josh Green's question on measles response by questioning MMR safety. New Mexico Gov. Michelle Lujan Grisham interrupted to say vaccines are safer than a child dying of measles. The two-dose vaccine is 97% effective and serious side effects are rare; the U.S. has lost measles elimination status.",
+              "strategic_implication": "Mixed federal messaging, together with the ACCV leadership changes, leaves states and health systems to carry vaccine confidence work. Clinicians should expect more parent questions about MMR safety heading into 2027.",
+              "confidence": "high",
+              "tags": [
+                "measles",
+                "vaccines",
+                "hhs",
+                "public-health",
+                "states"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-psychedelics-2027-fda-decisions-compass-resilient-usona",
+              "canonical_topic": "psychedelics-2027-fda-decisions-compass-resilient-usona",
+              "duplicate_group": "psychedelic-therapy",
+              "priority_score": 5,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T09:30:00Z"
+                }
+              ],
+              "title": "2027 could bring the first FDA psychedelic approvals, with decisions pending on Compass, Resilient (formerly Lykos) and Usona",
+              "summary": "STAT expects FDA reviews of submissions from Compass Pathways, Resilient Pharmaceuticals and the nonprofit Usona Institute to be the year's biggest psychedelics story, followed by challenges in rolling out the therapies. The full analysis is paywalled.",
+              "strategic_implication": "Approval would require new care models: monitored dosing sessions, trained facilitators and reimbursement for long visits. Behavioral health service lines should start assessing space, staffing and payer coverage now.",
+              "confidence": "medium",
+              "tags": [
+                "psychedelics",
+                "behavioral-health",
+                "fda",
+                "mental-health"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-montelukast-preschool-sleep-disorder-risk",
+              "canonical_topic": "montelukast-preschool-sleep-disorder-risk",
+              "duplicate_group": "pediatric-drug-safety",
+              "priority_score": 5,
+              "primary_source": "MedPage Today",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/pediatrics/asthma/124349",
+                  "source_type": "rss",
+                  "published_at": "2026-12-18T17:03:00Z"
+                }
+              ],
+              "title": "Swedish registry study links montelukast to 40% higher risk of sleep disorders in preschoolers",
+              "summary": "In a Thorax cohort study, children ages 6 months to 5 years who started montelukast had 2.6 versus 1.8 sleep-related events per 100 patient-years compared with inhaled corticosteroid users (HR 1.40). Risk was driven by children 6 to 24 months (46% higher); it was not significant in older children. The FDA added a boxed warning for neuropsychiatric effects in 2020, and evidence of benefit in preschool wheeze remains limited.",
+              "strategic_implication": "The study supports tightening pediatric prescribing defaults toward inhaled corticosteroids. Clinical decision support and family counseling should reflect the boxed warning, especially for toddlers.",
+              "confidence": "high",
+              "tags": [
+                "pediatrics",
+                "asthma",
+                "drug-safety",
+                "montelukast"
+              ]
+            },
+            {
+              "item_id": "2026-12-21-longevity-market-dementia-prevention-apoe4",
+              "canonical_topic": "longevity-market-dementia-prevention-apoe4",
+              "duplicate_group": "consumer-longevity",
+              "priority_score": 4,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-21T09:30:00Z"
+                }
+              ],
+              "title": "Longevity businesses are marketing paid dementia-prevention programs to people who learn they carry APOE4",
+              "summary": "STAT+ profiles a 73-year-old who learned through Yale research that she carries two APOE4 copies, a 60% chance of Alzheimer's by 85, and found little guidance on lowering her risk, a gap paid longevity programs now target. The full story is paywalled.",
+              "strategic_implication": "As blood biomarkers and genetic testing spread, demand for prevention counseling will outpace what traditional neurology and primary care offer. Systems can capture this demand with evidence-based brain-health programs before cash-pay vendors define the market.",
+              "confidence": "medium",
+              "tags": [
+                "alzheimers",
+                "longevity",
+                "consumer-health",
+                "genetics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-18",
       "generated_at": "2026-12-18T14:30:00Z",
       "headline": "Today's Healthcare Insights",
@@ -20168,785 +21092,7 @@
           ]
         }
       ]
-    },
-    {
-      "edition_date": "2026-11-09",
-      "generated_at": "2026-11-09T13:41:18Z",
-      "headline": "Today's Healthcare Insights",
-      "subheadline": "A cross-source executive briefing on healthcare policy, operations, and market signals.",
-      "summary_note": "Four states sued to delay Medicaid work requirements and Democrats targeted Medicaid cuts and ACA subsidies for early votes. A NYT analysis found nearly 30% of surprise-billing awards unpaid, Pennsylvania ordered Sharon Regional closed, Humana forecast more MA growth, and two heart drugs failed at AHA. Sources include STAT, Healthcare Dive, Becker's, KFF Health News, MedCity News, BioPharma Dive and MedTech Dive.",
-      "publish_ready": true,
-      "source_run": {
-        "sources_targeted": [
-          "Gmail labels InsightsSources/Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare",
-          "STAT News RSS (main, health, pharma, health-tech, politics, biotech)",
-          "Healthcare Dive RSS",
-          "BioPharma Dive, MedTech Dive, MedCity News, KFF Health News and Becker's Hospital Review RSS",
-          "Targeted web search for Nov. 7-9 developments"
-        ],
-        "sources_successful": [
-          "STAT News RSS fetched and screened for Nov. 6-9",
-          "Healthcare Dive, BioPharma Dive, MedTech Dive, MedCity News, KFF Health News and Becker's RSS fetched and screened",
-          "Articles read on Healthcare Dive, MedTech Dive, BioPharma Dive, Becker's, MedCity News, KFF Health News and STAT to verify figures",
-          "Web reading for NYT surprise-billing analysis, KFF Health News Nebraska work-requirements story, NYU Langone Lang1 release and NSTM-6 coverage"
-        ],
-        "sources_failed": [
-          "Gmail: label searches for all four InsightsSources labels and sender searches since Nov. 6 returned no messages in the connected mailbox; RSS sources used instead.",
-          "Several STAT+ articles (Medicaid lawsuit, BIO lawsuit, Democrats' agenda, AHA trials) were paywalled; those items rely on visible text, headlines and RSS descriptions.",
-          "NSTM-6 details come from secondary coverage (Pandora Report, STAT teaser) rather than the White House memo itself."
-        ],
-        "run_notes": "26 items cover developments reported Nov. 6 afternoon through Nov. 9. Checked against the prior 30 editions for repeats; excluded the Zolgensma tumor reports, ACA broker ruling, arbitrator decertifications, Siemens Olyrian and CVS split stories already covered. The Medicare billing-privileges provisions were covered in the Nov. 6 home health item and were not repeated. Medicaid lawsuit and GLOBE suit outcomes are pending."
-      },
-      "editorial_buckets": [
-        {
-          "name": "Policy, Payment, and Regulation",
-          "synthesis": "Four states sued to delay Medicaid work requirements as Nebraska's early rollout showed paperwork-driven losses, while Democrats lined up early votes on Medicaid and ACA subsidies. BIO challenged the GLOBE drug pricing pilot, an analysis found nearly 30% of surprise-billing awards unpaid, and the White House tightened synthetic DNA screening for federally funded labs.",
-          "items": [
-            {
-              "item_id": "2026-11-09-states-sue-delay-medicaid-work-requirements",
-              "canonical_topic": "states-sue-delay-medicaid-work-requirements",
-              "duplicate_group": "states-sue-delay-medicaid-work-requirements",
-              "priority_score": 10,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/06/states-sue-trump-delay-medicaid-work-requirements/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T22:05:00Z"
-                },
-                {
-                  "source": "KFF Health News",
-                  "url": "https://news.prairiepublic.org/news-from-npr/2026-11-09/nebraska-rushed-medicaid-work-rules-then-a-cancer-patient-was-told-hed-lost-coverage",
-                  "source_type": "web",
-                  "published_at": "2026-11-09T10:00:00Z"
-                }
-              ],
-              "title": "Four states sue to delay Medicaid work requirements as Nebraska's early rollout shows paperwork-driven losses",
-              "summary": "Oregon, Minnesota, New Mexico and Washington sued the Trump administration in federal court in Oregon on Nov. 5, arguing the One Big Beautiful Bill Act's Medicaid overhaul causes irreparable sovereign, fiscal and public-health harm and seeking to delay it. The suit follows a federal ruling less than a week earlier that implementing work requirements would cause irreparable harm. KFF Health News reports Nebraska, which started May 1, has about 70,000 adults subject to the 80-hour monthly rule; about 1,100 were denied for work-requirement reasons as of August, mostly for not answering information requests, and call-center waits doubled to 26 minutes by July.",
-              "strategic_implication": "With most states due to start Jan. 1, hospitals and FQHCs should plan for coverage churn driven by paperwork rather than employment status. Patient financial services teams should build enrollment-assistance and presumptive-eligibility workflows now, while tracking whether litigation or the new Congress pushes timelines back.",
-              "confidence": "high",
-              "tags": [
-                "medicaid",
-                "work-requirements",
-                "litigation",
-                "obbba",
-                "coverage"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-democrats-health-agenda-first-100-hours",
-              "canonical_topic": "democrats-health-agenda-first-100-hours",
-              "duplicate_group": "democrats-health-agenda-first-100-hours",
-              "priority_score": 9,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/09/democrat-healthcare-agenda-new-lawmakers-weigh-popular-vs-possible/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-09T14:30:00Z"
-                },
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/06/why-democrats-midterm-landslide-helps-hospital-industry/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T17:46:00Z"
-                }
-              ],
-              "title": "Democrats converge on reversing Medicaid cuts and restoring ACA subsidies, a relief for hospitals",
-              "summary": "After the midterm landslide, congressional Democrats broadly agree on two early moves: rolling back the Medicaid cuts in the 2025 tax law and permanently restoring the enhanced ACA premium tax credits that expired earlier in 2026. A party leadership memo cited by STAT aims to act in the first 100 hours of the new Congress in January and to block a drug discount model hospitals oppose. STAT notes hospital prices and consolidation are likely to get a pass while coverage expansion leads, though some members are pushing for bigger reforms.",
-              "strategic_implication": "Hospital finance teams can model an upside scenario for 2027-2028 Medicaid and exchange volume, but should not bank on it before legislation passes and survives a likely veto. Payers and exchange plans should prepare pricing and enrollment scenarios for restored subsidies.",
-              "confidence": "medium",
-              "tags": [
-                "midterms",
-                "medicaid",
-                "aca-subsidies",
-                "congress",
-                "hospitals"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-texas-democrats-medicaid-expansion-agenda",
-              "canonical_topic": "texas-democrats-medicaid-expansion-agenda",
-              "duplicate_group": "texas-democrats-medicaid-expansion-agenda",
-              "priority_score": 7,
-              "primary_source": "KFF Health News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "KFF Health News",
-                  "url": "https://kffhealthnews.org/elections/texas-democrats-state-healthcare-agenda-election-blue-wave-hinojosa-goodwin/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T23:32:00Z"
-                }
-              ],
-              "title": "Texas Democrats won statewide on health costs, but Medicaid expansion faces a 140-day session",
-              "summary": "Gov.-elect Gina Hinojosa and Lt. Gov.-elect Vikki Goodwin will be sworn in Jan. 19, 2027, a week after the legislative session opens. Both campaigned on expanding coverage, and Goodwin floated a state health plan funded through Texas' $24 billion rainy day fund. Nearly 5 million of the state's 32 million residents are uninsured, and expansion could make about 1 million newly eligible, with the federal government paying 90% of costs. The session ends in May, and the next regular session is in 2029.",
-              "strategic_implication": "Texas is the largest non-expansion state, so even partial action would shift uncompensated-care economics for safety-net and rural hospitals. Hospitals and county systems should prepare data on uncompensated care and coverage gaps before the January session.",
-              "confidence": "high",
-              "tags": [
-                "texas",
-                "medicaid-expansion",
-                "state-policy",
-                "uninsured",
-                "midterms"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-bio-sues-globe-drug-pricing-model",
-              "canonical_topic": "bio-sues-globe-drug-pricing-model",
-              "duplicate_group": "bio-sues-globe-drug-pricing-model",
-              "priority_score": 8,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/07/bio-sues-to-block-globe-drug-pricing-model/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-07T16:57:00Z"
-                }
-              ],
-              "title": "BIO sues to block Medicare's GLOBE pilot tying drug prices to peer countries",
-              "summary": "The Biotechnology Innovation Organization and two California biotech trade groups filed suit Nov. 6 in the Northern District of California to stop the Global Benchmark for Efficient Drug Pricing (GLOBE) demonstration, arguing it exceeds Medicare's statutory authority. GLOBE tests the administration's most-favored-nation approach. STAT reports its direct impact is likely limited, but the industry wants to prevent a precedent.",
-              "strategic_implication": "The case will help define how far CMMI can use demonstration authority on drug pricing. Pharma market access teams and 340B or specialty pharmacy leaders should track it alongside negotiation and site-neutral changes, since a ruling could limit future international reference pricing.",
-              "confidence": "medium",
-              "tags": [
-                "drug-pricing",
-                "cmmi",
-                "most-favored-nation",
-                "litigation",
-                "pharma"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-surprise-billing-awards-unpaid",
-              "canonical_topic": "surprise-billing-awards-unpaid",
-              "duplicate_group": "surprise-billing-awards-unpaid",
-              "priority_score": 9,
-              "primary_source": "The New York Times",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "The New York Times",
-                  "url": "https://www.hawaiitribune-herald.com/2026/11/09/nation-world-news/flouting-consumer-law-insurers-refuse-to-pay-medical-bills-for-emergency-care/",
-                  "source_type": "web",
-                  "published_at": "2026-11-09T05:05:00Z"
-                }
-              ],
-              "title": "Nearly 30% of No Surprises Act arbitration awards have gone unpaid since 2024, NYT analysis finds",
-              "summary": "A New York Times analysis of 400,000 awards supplied by billing firm HaloMD found nearly 30% unpaid since 2024. Anthem had the highest nonpayment rate at 74%, and 83% in 2026; Cigna, UnitedHealthcare and Aetna also left significant shares unpaid, and Cigna disputed the 2026 figure. The law requires payment within 30 days and allows $100-per-day fines, but CMS has issued no penalties. Three federal appeals courts have ruled providers have no private right to sue, and the Labor Department is investigating Anthem.",
-              "strategic_implication": "Out-of-network ED, anesthesia and air ambulance providers should treat IDR wins as receivables that may not convert to cash. Revenue cycle leaders should track award aging by payer, file CMS complaints, and factor nonpayment into contract talks, alongside last week's arbitrator decertifications.",
-              "confidence": "high",
-              "tags": [
-                "no-surprises-act",
-                "idr",
-                "payers",
-                "revenue-cycle",
-                "air-ambulance"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-dna-synthesis-screening-policy-nstm6",
-              "canonical_topic": "dna-synthesis-screening-policy-nstm6",
-              "duplicate_group": "dna-synthesis-screening-policy-nstm6",
-              "priority_score": 7,
-              "primary_source": "The White House (OSTP/NSC)",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "The White House (OSTP/NSC)",
-                  "url": "https://pandorareport.org/2026/11/06/pandora-report-11-06-2026-biological-wargames-synbio-rules-and-avian-flu-updates/",
-                  "source_type": "web",
-                  "published_at": "2026-11-06T12:00:00Z"
-                },
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/09/health-news-new-rule-to-prevent-bioweapon-spread/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-09T17:55:00Z"
-                }
-              ],
-              "title": "White House requires federally funded labs to buy synthetic DNA only from certified, screened suppliers",
-              "summary": "The National Policy for Nucleic Acid Synthesis Screening (NSTM-6), released Nov. 5, replaces the 2024 framework and its supplier self-attestation. Federal funding recipients must buy synthetic nucleic acids and benchtop synthesizers only from HHS- or USDA-certified suppliers that screen orders of 50 or more nucleotides with NIST-verified tools, verify customers, report flagged orders and keep records for eight years. NIST standards are due in 90 days, and full DNA procurement compliance in 250 days. Violations risk False Claims Act exposure and up to five years of funding ineligibility. STAT framed the policy as a response to AI-enabled bioweapon risk.",
-              "strategic_implication": "Academic medical centers and research institutes need to inventory synthetic DNA purchasing and benchtop equipment now, because noncompliance is tied to federal grants and False Claims Act liability. Research compliance, procurement and biosafety offices should assign an owner before the 160-day supplier list is published.",
-              "confidence": "high",
-              "tags": [
-                "biosecurity",
-                "dna-synthesis",
-                "research-compliance",
-                "ai",
-                "nist"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Digital Health and AI",
-          "synthesis": "A health-system-trained model beat general LLMs on denials and readmissions, while commentary stressed that AI device performance must be monitored after authorization. Chatbots may lower barriers for men seeking mental health support.",
-          "items": [
-            {
-              "item_id": "2026-11-09-nyu-langone-lang1-prediction-model",
-              "canonical_topic": "nyu-langone-lang1-prediction-model",
-              "duplicate_group": "nyu-langone-lang1-prediction-model",
-              "priority_score": 8,
-              "primary_source": "NYU Langone Health",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "NYU Langone Health",
-                  "url": "https://nyulangone.org/news/ai-models-predictions-accurate-enough-quickly-improve-medical-decisions",
-                  "source_type": "web",
-                  "published_at": "2026-11-09T12:00:00Z"
-                }
-              ],
-              "title": "NYU Langone's Lang1 model beats general LLMs at predicting denials and readmissions",
-              "summary": "NYU Langone researchers reported in Nature Medicine on Lang1, a prediction model trained on 80 billion tokens of EHR notes from more than 10 million patients over 20 years, plus general text. Compared with ChatGPT-4o, Llama and DeepSeek R1, it was nearly 24% better at predicting insurance denials, 9% better for 30-day readmissions and 1.6% better for in-hospital mortality, with validation at Beth Israel. NYU Langone plans to offer Lang1 to other hospitals as a confidential service.",
-              "strategic_implication": "This supports the case that health-system-specific models can beat general LLMs on operational tasks such as denials and capacity. CIOs and revenue cycle leaders should ask vendors for task-level evidence against local data rather than relying on general model benchmarks.",
-              "confidence": "high",
-              "tags": [
-                "ai",
-                "predictive-models",
-                "denials",
-                "readmissions",
-                "academic-medicine"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-ai-device-postmarket-performance-drift",
-              "canonical_topic": "ai-device-postmarket-performance-drift",
-              "duplicate_group": "ai-device-postmarket-performance-drift",
-              "priority_score": 6,
-              "primary_source": "MedCity News",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "MedCity News",
-                  "url": "https://medcitynews.com/2026/11/the-big-challenge-for-ai-in-healthcare-comes-after-approval/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T14:43:00Z"
-                }
-              ],
-              "title": "AI devices face their biggest test after FDA authorization",
-              "summary": "A MedCity News commentary notes the FDA has authorized about 1,450 AI-enabled devices, including about 295 in 2025 compared with about 6 in 2015. Performance can change after launch even without a model update: one authorized autonomous diabetic retinopathy system returned no result for a quarter of patients because of camera quality and pupil size. The author points to FDA predetermined change control plans and notes that no generative AI medical device had yet been authorized in the U.S.",
-              "strategic_implication": "AI governance committees should require local monitoring of no-result rates, subgroup performance and workflow failures, not just vendor clearance letters. Contracts should give the health system post-deployment performance data and change notifications.",
-              "confidence": "medium",
-              "tags": [
-                "ai-governance",
-                "fda",
-                "medical-devices",
-                "post-market-surveillance"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-ai-chatbots-men-mental-health",
-              "canonical_topic": "ai-chatbots-men-mental-health",
-              "duplicate_group": "ai-chatbots-men-mental-health",
-              "priority_score": 5,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/09/ai-chatbots-can-overcome-mental-health-barriers-in-men/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-09T14:30:00Z"
-                }
-              ],
-              "title": "Men report feeling less judged opening up to AI chatbots than to people",
-              "summary": "STAT reports that men, who are less likely to seek mental health care, often say they feel more comfortable and less judged talking with AI chatbots. The story examines whether that lower barrier could be a way into care, while noting chatbots are imperfect substitutes for therapists.",
-              "strategic_implication": "Behavioral health leaders and employers can treat chatbots as a possible front door to reach men who avoid care, but only with clear escalation to clinicians and safety guardrails. Track outcomes before scaling.",
-              "confidence": "medium",
-              "tags": [
-                "behavioral-health",
-                "chatbots",
-                "mens-health",
-                "ai"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Market and Industry Signals",
-          "synthesis": "Humana expects more MA growth and better star ratings, while systems split on owning health plans and keep selling noncore hospitals. Lilly moved branded GLP-1s into Hims, two heart drugs failed at AHA, and J&J won a subcutaneous oncology approval.",
-          "items": [
-            {
-              "item_id": "2026-11-09-humana-q3-2026-ma-growth-2027",
-              "canonical_topic": "humana-q3-2026-ma-growth-2027",
-              "duplicate_group": "humana-q3-2026-ma-growth-2027",
-              "priority_score": 9,
-              "primary_source": "Healthcare Dive",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "Healthcare Dive",
-                  "url": "https://www.healthcaredive.com/news/humana-expects-medicare-advantage-membership-growth-2027-hum-q3/873966/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T12:23:00Z"
-                }
-              ],
-              "title": "Humana expects more Medicare Advantage growth in 2027 and targets a 3% MA margin in 2028",
-              "summary": "Humana reported third-quarter profit of $162 million on $41.2 billion in revenue and raised 2026 adjusted EPS guidance to at least $9.50. More than 1 million new seniors joined in 2026, and early 2027 sign-ups beat expectations. The share of members in plans rated 4 stars or higher rises from 41% in 2026 to 93% in 2027, supporting 2028 bonus payments. MA is 40% of membership and 80% of premiums.",
-              "strategic_implication": "Humana's star-rating recovery gives it more room to compete on benefits in 2027-2028. Providers negotiating MA contracts should expect Humana to push growth while protecting margin, and should use quality performance as leverage.",
-              "confidence": "high",
-              "tags": [
-                "medicare-advantage",
-                "humana",
-                "earnings",
-                "star-ratings",
-                "payers"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-health-systems-weigh-owning-health-plans",
-              "canonical_topic": "health-systems-weigh-owning-health-plans",
-              "duplicate_group": "health-systems-weigh-owning-health-plans",
-              "priority_score": 7,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/to-insure-or-not-to-insure-7-systems-weigh-the-health-plan-question/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T22:37:00Z"
-                }
-              ],
-              "title": "Health systems split on owning health plans as some enter MA and others exit",
-              "summary": "Carle Health, Michigan Medicine, Memorial Hermann, Providence and UMass Memorial have closed or sold insurance arms in the last two years. Others are expanding: MultiCare enters Medicare Advantage in three counties in 2027, St. Luke's (about 65,000 members) adds MA in seven counties, and Henry Ford Health's MA enrollment rose nearly 46% to more than 132,000. WVU Medicine's Peak Health estimates it needs 30,000 MA members to break even, while Presbyterian is winding down most MA plans for 2027.",
-              "strategic_implication": "Provider-owned plans need scale, risk capital and years of value-based infrastructure. Boards weighing a plan should test break-even membership and capital reserves against the payer partnership or risk-contract alternatives.",
-              "confidence": "high",
-              "tags": [
-                "provider-sponsored-plans",
-                "medicare-advantage",
-                "value-based-care",
-                "strategy"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-large-systems-divesting-hospitals",
-              "canonical_topic": "large-systems-divesting-hospitals",
-              "duplicate_group": "large-systems-divesting-hospitals",
-              "priority_score": 7,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/hospital-transactions-and-valuation/7-large-health-systems-selling-hospitals/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T22:18:00Z"
-                }
-              ],
-              "title": "Ten large systems are selling hospitals to exit noncore markets",
-              "summary": "Becker's tracks divestitures by CommonSpirit, CHS, ScionHealth, Providence, Trinity, Quorum, Franciscan Alliance, Banner, HCA and Sanford. CHS sold Crestwood Medical Center for $459 million, four Arkansas hospitals for $110 million and its Tennessee stake for $623 million. CommonSpirit sold three Ohio hospitals to UPMC, and Trinity transferred a 182-bed Massachusetts hospital to Baystate effective Nov. 1.",
-              "strategic_implication": "Portfolio pruning favors regional systems that buy density in their home markets. Buyers should check post-close service-line commitments and Medicaid exposure, and state regulators will likely look harder at rural service changes.",
-              "confidence": "high",
-              "tags": [
-                "m-and-a",
-                "divestitures",
-                "community-health-systems",
-                "commonspirit"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-lilly-hims-glp1-self-pay-deal",
-              "canonical_topic": "lilly-hims-glp1-self-pay-deal",
-              "duplicate_group": "lilly-hims-glp1-self-pay-deal",
-              "priority_score": 7,
-              "primary_source": "BioPharma Dive",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "BioPharma Dive",
-                  "url": "https://www.biopharmadive.com/news/lilly-hims-alnylam-boehringer-ultragenyx-sevasemten-ani-egetis/873843/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T13:13:00Z"
-                }
-              ],
-              "title": "Lilly brings Zepbound and Foundayo to Hims & Hers at standard self-pay prices",
-              "summary": "Eli Lilly will offer Zepbound, from $299 a month, and oral Foundayo, from $149 a month, to eligible Hims & Hers patients at the same self-pay prices available elsewhere. Hims previously sold compounded GLP-1s, changed course in March after a Novo legal challenge and signed a similar Novo deal that month.",
-              "strategic_implication": "Branded GLP-1s are moving through direct-to-consumer telehealth at prices close to cash-pay alternatives, which shrinks the compounding market. Employers that dropped GLP-1 coverage should expect members to buy around the benefit, and health systems should consider how obesity care keeps patients in their networks.",
-              "confidence": "high",
-              "tags": [
-                "glp-1",
-                "direct-to-consumer",
-                "telehealth",
-                "eli-lilly",
-                "obesity"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-aha-2026-pelacarsen-ziltivekimab-fail",
-              "canonical_topic": "aha-2026-pelacarsen-ziltivekimab-fail",
-              "duplicate_group": "aha-2026-pelacarsen-ziltivekimab-fail",
-              "priority_score": 7,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/07/aha-conference-news-novartis-lp-a-pelacarsen-heart-disease-trial-mystery/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-07T19:50:00Z"
-                },
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/07/aha-2026-conference-novo-nordisk-zeus-trial-ziltivekimab-results/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-07T19:35:00Z"
-                }
-              ],
-              "title": "Novartis Lp(a) and Novo anti-inflammatory heart drugs fail outcomes trials at AHA",
-              "summary": "At AHA Scientific Sessions on Nov. 7, Novartis' Phase 3 HORIZON trial showed pelacarsen sharply lowered lipoprotein(a), which 1 in 5 people carry, but did not reduce heart attacks, strokes, revascularization or deaths over almost five years. Novo Nordisk's ZEUS trial found ziltivekimab lowered IL-6 without reducing cardiovascular events, and Novo had already halted two other trials. Both studies were published in NEJM.",
-              "strategic_implication": "The failures weaken the case for biomarker-driven cardiovascular drugs and may slow investment in Lp(a) and inflammation programs. Health systems and payers should be cautious about broad Lp(a) testing campaigns until outcome data exist.",
-              "confidence": "high",
-              "tags": [
-                "cardiology",
-                "clinical-trials",
-                "novartis",
-                "novo-nordisk",
-                "aha-2026"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-rybrevant-faspro-head-neck-approval",
-              "canonical_topic": "rybrevant-faspro-head-neck-approval",
-              "duplicate_group": "rybrevant-faspro-head-neck-approval",
-              "priority_score": 6,
-              "primary_source": "MedCity News",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "MedCity News",
-                  "url": "https://medcitynews.com/2026/11/johnson-johnson-rybrevant-faspro-fda-approval-bispecific-antibody-egfr-met-head-neck-cancer-oncology-jnj/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T22:35:00Z"
-                }
-              ],
-              "title": "FDA grants accelerated approval to J&J's subcutaneous Rybrevant Faspro for head and neck cancer",
-              "summary": "The FDA granted accelerated approval to Rybrevant Faspro as a single agent for advanced head and neck squamous cell carcinoma that progressed after chemotherapy and immunotherapy, excluding HPV-associated oropharyngeal cancer. A Phase 1b/2 study showed a 42% response rate, with complete responses in 15%. The injection takes about five minutes compared with two to five hours for IV Rybrevant, and a confirmatory Phase 3 trial is ongoing.",
-              "strategic_implication": "Subcutaneous oncology biologics free up infusion chair time and may shift where patients are treated. Cancer centers should update capacity, pharmacy and reimbursement models as more subcutaneous options arrive.",
-              "confidence": "high",
-              "tags": [
-                "oncology",
-                "fda-approval",
-                "subcutaneous",
-                "johnson-and-johnson"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-natera-tandem-ceo-transitions",
-              "canonical_topic": "natera-tandem-ceo-transitions",
-              "duplicate_group": "natera-tandem-ceo-transitions",
-              "priority_score": 5,
-              "primary_source": "MedTech Dive",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "MedTech Dive",
-                  "url": "https://www.medtechdive.com/news/natera-promotes-solomon-moshkevich-to-ceo/874022/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T17:46:00Z"
-                },
-                {
-                  "source": "MedTech Dive",
-                  "url": "https://www.medtechdive.com/news/tandem-diabetes-care-names-next-ceo/874001/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T15:36:00Z"
-                }
-              ],
-              "title": "Natera and Tandem Diabetes name new CEOs",
-              "summary": "Natera made Solomon Moshkevich CEO immediately, replacing Steve Chapman despite 34.1% revenue growth to $794 million in the third quarter. Shares fell nearly 14% on the surprise. Tandem Diabetes Care named GE HealthCare's Jeannette Bankes CEO starting Nov. 16, succeeding John Sheridan, who retires at year-end, as its Mobi Tubeless pump is in late-stage FDA review.",
-              "strategic_implication": "Leadership changes at diagnostics and diabetes device companies can shift pricing, channel and partnership priorities. Health system supply chain and lab leaders should watch for strategy changes at Natera on oncology testing and at Tandem on pharmacy-channel distribution.",
-              "confidence": "high",
-              "tags": [
-                "medtech",
-                "diagnostics",
-                "leadership",
-                "diabetes-devices"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Provider Operations",
-          "synthesis": "Pennsylvania ordered Sharon Regional closed after a utility shutoff threat, part of a rise in missed hospital payrolls. Rural hospitals are weighing critical access conversion, denials keep climbing and academic systems are absorbing losses to fill psychiatric gaps.",
-          "items": [
-            {
-              "item_id": "2026-11-09-sharon-regional-license-revoked",
-              "canonical_topic": "sharon-regional-license-revoked",
-              "duplicate_group": "sharon-regional-license-revoked",
-              "priority_score": 9,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/pennsylvania-revokes-hospitals-license-orders-closure/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-07T00:07:00Z"
-                }
-              ],
-              "title": "Pennsylvania revokes Sharon Regional's license after its power company threatened shutoff",
-              "summary": "The Pennsylvania Department of Health revoked Sharon Regional Medical Center's license effective Nov. 17 and ordered it to close after Penn Power moved to cut electricity over a $638,527 unpaid bill. New admissions stopped Nov. 4, emergency services were suspended Nov. 6, and a closure plan is due Nov. 10. Tenor Health Foundation reopened the former Steward hospital in May 2025 and has 30 days to appeal.",
-              "strategic_implication": "The case shows how quickly vendor and utility defaults can turn into regulatory closure for distressed hospitals. Regional EMS and neighboring hospitals need surge and transfer plans, and anyone acquiring former Steward or distressed assets should test liquidity runway, not just reopening plans.",
-              "confidence": "high",
-              "tags": [
-                "hospital-closures",
-                "financial-distress",
-                "steward",
-                "pennsylvania",
-                "regulatory"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-delayed-hospital-payroll-wave-2026",
-              "canonical_topic": "delayed-hospital-payroll-wave-2026",
-              "duplicate_group": "delayed-hospital-payroll-wave-2026",
-              "priority_score": 8,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/whats-driving-a-wave-of-delayed-hospital-payroll/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T21:51:00Z"
-                }
-              ],
-              "title": "More hospitals are missing payroll in 2026 as margins thin",
-              "summary": "Becker's counts four hospitals with delayed or disrupted payroll so far in 2026, compared with two in all of 2025, and four more that warned payroll was at risk. Cases include Sharon Regional, Vista Medical Center East and Gateway Regional, which delayed pay for more than 600 employees in August. Kaufman Hall put the national median operating margin at 1.8% in August, with 43% of hospitals losing money, and the AHA says more than 300 rural hospitals are at risk from Medicaid cuts.",
-              "strategic_implication": "Missed payroll is often a leading indicator of closure or sudden service loss. State health departments, payers and nearby systems should treat it as an early warning for access planning, and workforce agencies should expect displaced staff.",
-              "confidence": "high",
-              "tags": [
-                "financial-distress",
-                "payroll",
-                "rural-hospitals",
-                "margins"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-olympic-medical-center-cah-conversion",
-              "canonical_topic": "olympic-medical-center-cah-conversion",
-              "duplicate_group": "olympic-medical-center-cah-conversion",
-              "priority_score": 6,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/washington-hospital-weighs-critical-access-designation/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T21:56:00Z"
-                }
-              ],
-              "title": "Washington's Olympic Medical Center weighs converting to a critical access hospital",
-              "summary": "Port Angeles-based Olympic Medical Center, with 67 beds and an average census of 47, is studying critical access designation, which could raise Medicare reimbursement but cap it at 25 beds. Consultants are looking at separate rehab or psych units, hospice and nursing-facility partnerships, and a final options comparison is due later this month.",
-              "strategic_implication": "Critical access conversion is becoming a margin strategy for mid-size rural hospitals, not just very small ones. Leaders should model whether distinct-part units and post-acute partnerships can keep services that would otherwise exceed the 25-bed cap.",
-              "confidence": "high",
-              "tags": [
-                "critical-access-hospitals",
-                "rural-health",
-                "medicare-reimbursement"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-experian-2026-state-of-claims-denials",
-              "canonical_topic": "experian-2026-state-of-claims-denials",
-              "duplicate_group": "experian-2026-state-of-claims-denials",
-              "priority_score": 7,
-              "primary_source": "MedCity News",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "MedCity News",
-                  "url": "https://medcitynews.com/2026/11/experian-health-survey-providers-struggle-amid-increasing-claim-denials/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T19:19:00Z"
-                }
-              ],
-              "title": "Experian survey: 75% of providers say claim denials are still rising",
-              "summary": "Experian Health's 2026 State of Claims survey of 204 revenue cycle professionals found 75% see denials increasing and 40% have at least 10% of claims denied. Seventy-eight percent said payer policies change more often, up from 67% in 2022, and services not covered was the top denial reason. Eighty-four percent said AI could improve claims management, and 64% plan to invest in it.",
-              "strategic_implication": "Front-end eligibility and coverage accuracy remains the biggest fix. CFOs should require denial-prevention AI to be measured on overturn and first-pass rates by payer, and pair it with the Lang1-style prediction work emerging from academic systems.",
-              "confidence": "high",
-              "tags": [
-                "revenue-cycle",
-                "denials",
-                "payers",
-                "ai"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-health-systems-fill-psych-social-gaps",
-              "canonical_topic": "health-systems-fill-psych-social-gaps",
-              "duplicate_group": "health-systems-fill-psych-social-gaps",
-              "priority_score": 6,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/hospital-management-administration/50m-a-year-what-happens-when-health-systems-cover-gaps-no-one-else-will/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T21:51:00Z"
-                }
-              ],
-              "title": "UCLA expects its new 139-bed psychiatric campus to lose $50 million a year",
-              "summary": "UCLA Health is opening a $650 million, 139-bed mental health campus in Mid-Wilshire in January because its psychiatric hospital runs at 110% capacity and EDs start each day with 15 to 20 patients waiting for beds. CEO Johnese Spisso expects it to lose about $50 million a year. Johns Hopkins cut ED visits among high utilizers by 30% through a housing program under an 1115 waiver, and UNC Health cut rural maternity drive times from 90 minutes to under 45.",
-              "strategic_implication": "Academic systems are absorbing structural losses to fill community gaps. Boards should make that tradeoff explicit, tie it to ED boarding and throughput savings, and seek state or Medicaid waiver funding to share the cost.",
-              "confidence": "high",
-              "tags": [
-                "behavioral-health",
-                "ed-boarding",
-                "community-benefit",
-                "1115-waiver"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Workforce & Clinical Practice",
-          "synthesis": "Nurses at Endeavor's Edward Hospital unionized during a merger, and nursing students are adopting AI ahead of their schools. AHA trials questioned community cardiac arrest training at current scale and refined blood pressure targets, and liver experts agreed on an ACLF definition.",
-          "items": [
-            {
-              "item_id": "2026-11-09-endeavor-edward-nurses-unionize",
-              "canonical_topic": "endeavor-edward-nurses-unionize",
-              "duplicate_group": "endeavor-edward-nurses-unionize",
-              "priority_score": 7,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/hr/endeavor-hospital-nurses-vote-to-unionize-amid-rush-merger-plans/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T22:27:00Z"
-                }
-              ],
-              "title": "Endeavor Edward Hospital nurses vote to unionize as Rush merger advances",
-              "summary": "More than 1,200 registered nurses at Endeavor Health Edward Hospital in Naperville, Ill., voted 65% to join National Nurses Organizing Committee, with ballots counted Nov. 6. The union now represents more than 10,000 Chicago-area nurses. Nurses at four other Endeavor hospitals petitioned Oct. 22 to join Teamsters Local 743, as Endeavor and Rush pursue a merger that would create a 12-hospital, 46,000-employee system.",
-              "strategic_implication": "Merger periods are triggering union drives as nurses seek staffing protections before integration. Systems planning combinations should budget for first-contract bargaining and staffing commitments in integration plans.",
-              "confidence": "high",
-              "tags": [
-                "nursing",
-                "unions",
-                "labor",
-                "mergers",
-                "endeavor-rush"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-nursing-students-ai-adoption-survey",
-              "canonical_topic": "nursing-students-ai-adoption-survey",
-              "duplicate_group": "nursing-students-ai-adoption-survey",
-              "priority_score": 6,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/quality/nursing/nursing-students-are-using-ai-faster-than-schools-can-govern-it-survey/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-06T21:26:00Z"
-                }
-              ],
-              "title": "Nursing students are using AI faster than their schools can govern it",
-              "summary": "A Wolters Kluwer survey of 394 U.S. nursing students found AI use among 79% of BSN, 77% of LPN and 66% of ADN students, mostly for studying and exam prep. The top concern was accuracy at 57%, followed by school approval and clinical-skills development. A 2025 study found only 24% of RN programs use generative AI and 17% teach AI or digital health.",
-              "strategic_implication": "New graduates will arrive already using AI but with little formal training in its limits. Nurse residency and education leaders should add AI literacy, verification habits and policy expectations to onboarding.",
-              "confidence": "high",
-              "tags": [
-                "nursing-education",
-                "ai",
-                "workforce",
-                "academic-practice"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-nc-cardiac-arrest-community-training-trial",
-              "canonical_topic": "nc-cardiac-arrest-community-training-trial",
-              "duplicate_group": "nc-cardiac-arrest-community-training-trial",
-              "priority_score": 7,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/08/sudden-cardiac-arrest-survival-cpr-defibrillation-training/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-09T03:15:00Z"
-                }
-              ],
-              "title": "Large North Carolina trial finds cardiac arrest training did not improve survival",
-              "summary": "A randomized trial across 60 North Carolina counties, presented at AHA Nov. 8 and published in NEJM, tested intensive training for 911 dispatchers, first responders and communities. Among 22,459 out-of-hospital cardiac arrests over five years, survival with good neurologic outcome did not improve, though bystander CPR rose in year four with nearly 5% of residents trained. Denmark, where CPR training is tied to driver's licenses and about 80% of people are trained, reports 16% survival compared with 10% in the U.S.",
-              "strategic_implication": "Training programs below population scale may not change outcomes. EMS and public health leaders should focus on dispatcher-assisted CPR, AED access and broad training mandates, and measure bystander CPR as an intermediate target.",
-              "confidence": "high",
-              "tags": [
-                "ems",
-                "cardiac-arrest",
-                "public-health",
-                "emergency-preparedness",
-                "aha-2026"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-aha-2026-blood-pressure-targets",
-              "canonical_topic": "aha-2026-blood-pressure-targets",
-              "duplicate_group": "aha-2026-blood-pressure-targets",
-              "priority_score": 6,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/07/new-studies-on-blood-pressure-management-aha-conference-news/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-08T02:39:00Z"
-                }
-              ],
-              "title": "AHA trials support lower blood pressure targets after stroke but not in diabetes",
-              "summary": "OPTIMAL-STROKE, published in NEJM, found a systolic target of 120 mm Hg or lower reduced death or cardiovascular events over four years compared with a target below 140. The companion OPTIMAL-DIABETES trial found no benefit from the lower target in type 2 diabetes. A small REDUCE trial found early spironolactone after stroke helped more patients reach below 130/80 at three months.",
-              "strategic_implication": "Stroke programs and primary care should review post-stroke hypertension protocols, with kidney-function monitoring and care coordination. Quality measures should not assume one intensive target fits all.",
-              "confidence": "high",
-              "tags": [
-                "hypertension",
-                "stroke",
-                "clinical-guidelines",
-                "aha-2026"
-              ]
-            },
-            {
-              "item_id": "2026-11-09-aclf-unified-definition",
-              "canonical_topic": "aclf-unified-definition",
-              "duplicate_group": "aclf-unified-definition",
-              "priority_score": 5,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/09/acute-on-chronic-liver-failure-new-definition/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-09T14:30:00Z"
-                }
-              ],
-              "title": "Liver societies agree on a single definition of acute-on-chronic liver failure",
-              "summary": "Five liver societies, drug companies and regulators agreed on unified criteria for acute-on-chronic liver failure, published in Hepatology, after a May meeting in Barcelona. The definition starts with bilirubin and INR thresholds and then assesses brain, kidney, circulatory and respiratory dysfunction, benchmarked against 30-day mortality. Experts said differing definitions had delayed treatment and stalled trials; unlike acute liver failure, ACLF does not get extra transplant-list priority in the U.S.",
-              "strategic_implication": "A common definition should speed drug trials and could support future transplant allocation changes. Transplant and hepatology programs should update case identification and registry coding.",
-              "confidence": "medium",
-              "tags": [
-                "hepatology",
-                "transplant",
-                "clinical-definitions"
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-18T14:30:00Z"
+  "last_updated": "2026-12-21T13:30:00Z"
 }

@@ -3,6 +3,896 @@
   "workflow_version": "2.0",
   "editions": [
     {
+      "edition_date": "2026-12-23",
+      "generated_at": "2026-12-23T14:05:00Z",
+      "headline": "Today's Healthcare Insights",
+      "subheadline": "A cross-source executive briefing on healthcare policy, operations, and market signals.",
+      "summary_note": "Holiday-week news moved to courts, enforcers and outbreak response. Hospitals asked an appeals court to halt the 340B rebate pilot before Jan. 1, a judge blocked HHS's Title X grant conditions, and the FTC forced a private equity-backed anesthesia group to unwind exclusive Texas hospital contracts. Orlando Health is on downtime procedures after a cyber event, about 25,000 Kaiser nurses struck over AI, and CDC warned clade Ib mpox is now spreading domestically as it released a measles plan without a budget. Sources include STAT, KFF Health News, Healthcare Dive, BioPharma Dive, Becker's, MedCity News, MedPage Today, AP, CDC and DOJ.",
+      "publish_ready": true,
+      "source_run": {
+        "sources_targeted": [
+          "Gmail labels InsightsSources/Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare",
+          "STAT News RSS (main, health, pharma, health-tech, politics)",
+          "Healthcare Dive, BioPharma Dive, KFF Health News, Becker's (Hospital Review, Payer), Healthcare Brew, MedCity News and MedPage Today RSS",
+          "Primary-source and wire confirmation (CDC HAN, DOJ, AP, Reuters, Point32Health notice, local Orlando reporting)"
+        ],
+        "sources_successful": [
+          "STAT News RSS fetched and screened from midday Dec. 22 through the morning of Dec. 23",
+          "Healthcare Dive, BioPharma Dive, KFF Health News, Becker's Hospital Review, Becker's Payer Issues, MedCity News and MedPage Today RSS fetched and screened",
+          "Articles read on Healthcare Dive, BioPharma Dive, STAT, MedPage Today and MedCity News; Becker's and KFF full text read from RSS; CDC HAN, DOJ, AP and Reuters used to confirm items first seen in roundups"
+        ],
+        "sources_failed": [
+          "Gmail: InsightsSources label and sender searches (Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare) returned no messages in the past three days; RSS sources used instead.",
+          "Healthcare Brew RSS had no new items in the window; STAT category feeds had no items beyond the main feed.",
+          "Hospitalogy, Fierce Healthcare and Modern Healthcare were not fetched because they refused automated access in prior runs.",
+          "STAT+ stories on the FTC-USAP settlement and the measles plan were paywalled beyond their openings; the FTC item is marked medium confidence as STAT is the sole source. STAT's Japan regenerative-medicine opinion and MEHA newsletter were paywalled and not itemized."
+        ]
+      },
+      "run_notes": "29 items cover developments reported from midday Dec. 22 through the morning of Dec. 23. Checked against the prior 30 editions for repeats: the 340B item updates the Dec. 8 district court ruling; the measles item updates the Dec. 17 draft plan; the Brookings IDR item is new data distinct from Nov. 27 and Nov. 24 IDR process items; the intismeran item follows the Dec. 17 bladder data with the FDA filing; the Anthem NY item is separate from prior contract-fight trackers. Excluded as already covered on Dec. 22: Zenddmya approval, AbbVie obesity license, Epic OIG inquiry, Murray public health bill, MEHA summit, China biotech deal stakes, long COVID naltrexone trial, DOL association health plans, and Becker's 'what leaders stopped doing' (the operations-leader follow-up was not itemized). Screened but not itemized: SSM regional CFO move, customer service rankings, clinician CEOs at health plans, Vertex DM1 data, Japan regenerative medicine opinion (paywalled), STAT medical debt series part 9, STAT photos, KFF Bill of the Month year-end and audio, MedCity frontier-model and FrontOffice+ items, sponsored content, MedPage clinical study and meeting coverage.",
+      "editorial_buckets": [
+        {
+          "name": "Policy, Payment, and Regulation",
+          "synthesis": "Year-end policy action shifted to the courts and enforcers. Hospitals made a last-ditch appeal to stop the Jan. 1 340B rebate pilot, a judge blocked HHS's Title X conditions, DOJ sued a Rhode Island overdose prevention site, and the FTC forced a PE-backed anesthesia group to unwind exclusive Texas contracts. Brookings data show No Surprises arbitration awards far above pre-law prices, Philips will pay more than $335 million over recalled devices, and state Medicaid and mandate fights continue in Indiana and New York.",
+          "items": [
+            {
+              "item_id": "2026-12-23-aha-340b-rebate-emergency-motion-first-circuit",
+              "canonical_topic": "aha-340b-rebate-emergency-motion-first-circuit",
+              "duplicate_group": "340b-rebate-model",
+              "priority_score": 9,
+              "primary_source": "Healthcare Dive",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Healthcare Dive",
+                  "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T15:50:26Z"
+                }
+              ],
+              "title": "AHA and hospitals ask the 1st Circuit for an emergency halt to HRSA's 340B rebate pilot days before its Jan. 1 launch",
+              "summary": "The American Hospital Association, the Maine Hospital Association and several safety-net hospitals filed an emergency motion with the 1st U.S. Circuit Court of Appeals, after a Maine district judge ruled earlier this month that the pilot could proceed. The model would replace upfront 340B discounts with post-dispensing refunds on about two dozen drugs, requiring claims-level data before refunds are paid. Plaintiffs argue HRSA underestimated operational costs and cite Maine hospitals' median of about nine days cash on hand. No hearing date is set; the 340B Rebate Model Delay Act would push the pilot to the end of 2028.",
+              "strategic_implication": "Covered entities should plan for a Jan. 1 go-live as the base case: confirm wholesaler and claims-data workflows, model the working-capital float for full-price purchases, and track refund turnaround by manufacturer from week one. That data will matter both for the appeal and for any 2027 congressional delay effort.",
+              "confidence": "high",
+              "tags": [
+                "340b",
+                "hrsa",
+                "litigation",
+                "safety-net",
+                "cash-flow"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-brookings-no-surprises-idr-awards-multiple-of-medicare",
+              "canonical_topic": "brookings-no-surprises-idr-awards-multiple-of-medicare",
+              "duplicate_group": "no-surprises-act-idr",
+              "priority_score": 8,
+              "primary_source": "Healthcare Dive",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Healthcare Dive",
+                  "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T15:18:15Z"
+                }
+              ],
+              "title": "Brookings: No Surprises Act arbitration awards run far above pre-law in-network prices, driven by a few PE-backed groups",
+              "summary": "A Brookings Center on Health Policy analysis of CMS dispute-level data found average imaging awards at 820% of Medicare, versus estimated pre-law in-network prices of roughly 203% to 270%, and air ambulance awards at 680% of Medicare versus 384% to 427%. Awards also exceeded pre-law out-of-network allowed amounts. TeamHealth, SCP Health and Envision accounted for 60% of emergency care disputes in the sample, and Pediatrix for 97% of neonatal and pediatric critical care disputes; all but Pediatrix are private equity-backed.",
+              "strategic_implication": "The report gives payers and employers a benchmark that sidesteps the contested QPA debate, strengthening the case for IDR reform in 2027. Hospital-based physician groups that rely on arbitration should expect tighter rules and scrutiny of dispute volume; health systems contracting with these groups should review exposure in their own employer plans.",
+              "confidence": "high",
+              "tags": [
+                "no-surprises-act",
+                "arbitration",
+                "private-equity",
+                "brookings",
+                "out-of-network"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-ftc-usap-settlement-texas-exclusive-contracts",
+              "canonical_topic": "ftc-usap-settlement-texas-exclusive-contracts",
+              "duplicate_group": "ftc-usap-antitrust",
+              "priority_score": 8,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T17:36:36Z"
+                }
+              ],
+              "title": "FTC settlement forces Welsh Carson-backed U.S. Anesthesia Partners to unwind exclusive Texas hospital contracts",
+              "summary": "U.S. Anesthesia Partners must end exclusive anesthesia contracts with five Houston and five Dallas hospitals, seven of them owned by HCA Healthcare, and release 245 clinicians from noncompete agreements. Future anesthesiology group acquisitions will require advance FTC approval. Parts of the settlement remain under seal; STAT's full story is behind its paywall.",
+              "strategic_implication": "This is a template for how federal antitrust enforcers will treat PE roll-ups: prior-approval requirements and noncompete releases rather than only fines. Hospitals in markets dominated by one anesthesia or hospital-based physician group should revisit exclusivity terms and prepare for recruiting opportunities as noncompetes fall away.",
+              "confidence": "medium",
+              "tags": [
+                "ftc",
+                "antitrust",
+                "private-equity",
+                "anesthesia",
+                "noncompetes"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-title-x-grant-conditions-blocked-maryland",
+              "canonical_topic": "title-x-grant-conditions-blocked-maryland",
+              "duplicate_group": "title-x-family-planning",
+              "priority_score": 7,
+              "primary_source": "AP",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "AP",
+                  "url": "https://apnews.com/article/title-x-grant-conditions-family-planning-cf6d8979fd1c03e09d832424325f8467",
+                  "source_type": "web",
+                  "published_at": "2026-12-22T23:26:00Z"
+                },
+                {
+                  "source": "Reuters",
+                  "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/",
+                  "source_type": "web",
+                  "published_at": "2026-12-22T00:00:00Z"
+                }
+              ],
+              "title": "Federal judge bars HHS from using its Title X priorities on contraception and gender as conditions for 2027 grants",
+              "summary": "U.S. District Judge Deborah Boardman in Maryland sided with 23 states challenging conditions in HHS's notice for the five-year Title X cycle beginning in 2027. The notice prioritized applicants that discourage contraception in favor of abstinence, eliminate DEI practices and recognize only two sexes. The judge found the conditions conflict with federal law and Title X regulations requiring client-centered, non-discriminatory counseling, and barred HHS from using the challenged priorities as funding conditions.",
+              "strategic_implication": "Title X grantees, including health departments and FQHCs, can prepare 2027 applications against existing program rules for now, but should expect an appeal. Keep compliance documentation for both scenarios and watch for a revised funding notice.",
+              "confidence": "high",
+              "tags": [
+                "title-x",
+                "family-planning",
+                "hhs",
+                "litigation",
+                "states"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-doj-sues-rhode-island-supervised-consumption-site",
+              "canonical_topic": "doj-sues-rhode-island-supervised-consumption-site",
+              "duplicate_group": "harm-reduction-federal-state",
+              "priority_score": 7,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T15:52:19Z"
+                }
+              ],
+              "title": "Justice Department sues Rhode Island's state-sanctioned supervised drug consumption site",
+              "summary": "DOJ alleges Project Weber/RENEW in Providence, which opened in December 2024 with opioid settlement funds and state and city support, violates the Controlled Substances Act. The nonprofit says staff intervened in 173 life-threatening situations in its first year and clinicians provided more than 2,600 services to 343 people. It is one of only two U.S. sites; legal experts expect DOJ to seek a ruling like the Third Circuit's Safehouse decision to deter other states.",
+              "strategic_implication": "Health systems and health departments funding harm reduction with opioid settlement dollars should review federal legal exposure and grant terms. The case is another front in the federal-state fight over who regulates public health services, alongside Title X and gender-affirming care.",
+              "confidence": "high",
+              "tags": [
+                "harm-reduction",
+                "overdose",
+                "doj",
+                "opioid-settlement",
+                "federalism"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-hochul-vetoes-six-insurance-mandate-bills",
+              "canonical_topic": "hochul-vetoes-six-insurance-mandate-bills",
+              "duplicate_group": "state-benefit-mandates",
+              "priority_score": 6,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/policy-updates/new-york-governor-vetoes-6-health-insurance-bills/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T15:53:54Z"
+                }
+              ],
+              "title": "New York Gov. Hochul vetoes six insurance bills, citing a 3%-plus premium impact",
+              "summary": "The vetoed bills would have required large-group coverage of acupuncture, brand-name coverage at generic cost sharing during FDA-recognized shortages, caps on PT and OT cost sharing, no-cost diabetes and prediabetes screening, group experience-rated coverage for certain Medicaid ACOs, and a PBM pharmacy reimbursement floor tied to national average drug cost plus the Medicaid dispensing fee. Hochul said the bills together would raise premiums by more than 3%.",
+              "strategic_implication": "Affordability is now a governor-level veto rationale even for popular mandates, including PBM pharmacy-payment floors. Pharmacies and specialty advocates in other states should expect premium-impact arguments to decide 2027 mandate fights.",
+              "confidence": "high",
+              "tags": [
+                "new-york",
+                "benefit-mandates",
+                "pbm",
+                "premiums",
+                "state-policy"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-philips-respironics-335m-doj-resolution",
+              "canonical_topic": "philips-respironics-335m-doj-resolution",
+              "duplicate_group": "philips-cpap-recall",
+              "priority_score": 7,
+              "primary_source": "U.S. Department of Justice",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "U.S. Department of Justice",
+                  "url": "https://www.justice.gov/usao-edpa/pr/philips-respironics-agrees-pay-more-335-million-resolve-criminal-and-civil",
+                  "source_type": "web",
+                  "published_at": "2026-12-21T00:00:00Z"
+                },
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/practicemanagement/medicolegal/124386",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T14:34:52Z"
+                }
+              ],
+              "title": "Philips Respironics will pay more than $335 million to resolve criminal and False Claims Act cases over recalled sleep and respiratory devices",
+              "summary": "Under a deferred prosecution agreement, Philips RS North America will pay a criminal penalty of about $75 million. A separate civil settlement pays about $227 million to the United States and about $33 million to participating states over claims to Medicare, Medicaid, TRICARE and the VA for devices with degraded PE-PUR foam sold from December 2019 to June 2021. The civil claims are allegations except as admitted under the DPA.",
+              "strategic_implication": "The resolution reinforces that federal programs will pursue manufacturers, not just providers, for payments on defective devices. Durable medical equipment suppliers and sleep programs should confirm recall remediation records are complete in case of downstream audits.",
+              "confidence": "high",
+              "tags": [
+                "doj",
+                "false-claims-act",
+                "medical-devices",
+                "recall",
+                "medicare"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-mdwise-sues-indiana-medicaid-contract-termination",
+              "canonical_topic": "mdwise-sues-indiana-medicaid-contract-termination",
+              "duplicate_group": "indiana-medicaid-procurement",
+              "priority_score": 6,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/legal/indiana-payer-sues-state-over-lost-medicaid-contracts/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T19:07:50Z"
+                }
+              ],
+              "title": "McLaren's MDwise sues Indiana's Medicaid agency, alleging early contract termination to avoid paying more than $280 million",
+              "summary": "MDwise, which served about 300,000 Indiana Medicaid members under contracts set to run through 2026, says the state ended them a year early after a review calling it the most expensive and lowest-quality of four plans. The insurer alleges FSSA pressured it to forfeit money owed, tried to steer it into a below-market sale to Molina and blocked talks with Centene. It seeks a jury trial and damages in the hundreds of millions.",
+              "strategic_implication": "As states squeeze Medicaid budgets under HR 1, provider-sponsored plans face contract and payment risk directly from state agencies. Health systems that own Medicaid plans should stress-test contract-termination clauses and receivable exposure.",
+              "confidence": "high",
+              "tags": [
+                "medicaid",
+                "managed-care",
+                "indiana",
+                "litigation",
+                "provider-sponsored-plans"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Digital Health and AI",
+          "synthesis": "A cyber event at Orlando Health pushed a 28-hospital Florida system onto downtime procedures during the holiday surge, and Point32Health disclosed a SaaS enrollment-tool exposure. Privacy litigation is moving from hospitals to insurer member portals. On the consumer side, AI tools are becoming a front door for patients who cannot get appointments, raising questions about portability and navigation.",
+          "items": [
+            {
+              "item_id": "2026-12-23-orlando-health-cyber-event-downtime",
+              "canonical_topic": "orlando-health-cyber-event-downtime",
+              "duplicate_group": "orlando-health-cyber-event",
+              "priority_score": 9,
+              "primary_source": "Healthcare Dive",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Healthcare Dive",
+                  "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T15:30:28Z"
+                },
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-keeps-patient-appointments-during-cyber-event/",
+                  "source_type": "web",
+                  "published_at": "2026-12-22T00:00:00Z"
+                },
+                {
+                  "source": "ClickOrlando (WKMG)",
+                  "url": "https://www.clickorlando.com/news/local/2026/12/21/cyber-event-at-orlando-health/",
+                  "source_type": "web",
+                  "published_at": "2026-12-22T12:10:00Z"
+                }
+              ],
+              "title": "Orlando Health 'cyber event' disrupts electronic systems and phones across its 28-hospital system",
+              "summary": "Orlando Health reported a cyber event beginning Dec. 21 affecting electronic systems and phone lines; it has not called the incident a cyberattack or said how many of its roughly two dozen-plus hospitals, 15 freestanding EDs and 145 outpatient sites in Florida, Alabama and Puerto Rico are affected. Staff reverted to paper charting and downtime procedures, and local reporting describes delayed procedures and some imaging pushed into January. The system has given no restoration timeline.",
+              "strategic_implication": "A holiday-week outage at a major Florida system during peak respiratory season is a live test of downtime readiness. Neighboring Central Florida hospitals and EMS should prepare for diversion and transfer surges, and all systems should confirm downtime forms, phone fallbacks and manual medication workflows are current.",
+              "confidence": "high",
+              "tags": [
+                "cybersecurity",
+                "florida",
+                "downtime",
+                "orlando-health",
+                "hospital-operations"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-point32health-salesforce-enrollment-tool-exposure",
+              "canonical_topic": "point32health-salesforce-enrollment-tool-exposure",
+              "duplicate_group": "payer-data-breaches",
+              "priority_score": 6,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/payer/point32health-discloses-possible-data-breach-tied-to-salesforce-tool/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T16:46:37Z"
+                },
+                {
+                  "source": "Point32Health via PR Newswire",
+                  "url": "https://www.morningstar.com/news/pr-newswire/20261221ne25111/point32health-notifies-individuals-of-privacy-incident",
+                  "source_type": "web",
+                  "published_at": "2026-12-21T00:00:00Z"
+                }
+              ],
+              "title": "Point32Health says a Salesforce enrollment tool vulnerability may have exposed Medicare plan applicants' diagnoses and some SSNs",
+              "summary": "Point32Health found the vulnerability around April 15, took the tool offline and later found activity consistent with unauthorized access; on Oct. 22 it determined names, birth dates, contact details, Medicare or insurance IDs, PCP names, diagnosis information and, for some, Social Security numbers may have been exposed. It has not disclosed how many Medicare Advantage and Medigap applicants were affected and says it is not aware of misuse.",
+              "strategic_implication": "Third-party SaaS configurations, especially CRM and enrollment tools, remain an under-audited breach path. Plans and providers should inventory externally facing SaaS forms holding PHI and confirm access controls, logging and notification timelines; the eight-month gap from detection to notice will draw regulator attention.",
+              "confidence": "high",
+              "tags": [
+                "data-breach",
+                "saas",
+                "medicare-advantage",
+                "privacy",
+                "point32health"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-insurer-member-portal-tracking-class-actions",
+              "canonical_topic": "insurer-member-portal-tracking-class-actions",
+              "duplicate_group": "health-data-privacy",
+              "priority_score": 7,
+              "primary_source": "KFF Health News",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "KFF Health News",
+                  "url": "https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T10:00:00Z"
+                }
+              ],
+              "title": "Class actions against Humana, Cigna, BCBS Michigan and Elevance allege member-portal tracking shared health searches with advertisers",
+              "summary": "Four federal class actions allege that insurers' member portals captured clicks and searches, such as drug coverage or provider lookups, and sent them to advertising partners in violation of wiretapping laws and HIPAA. The insurers deny the claims and have moved to dismiss. Federal rules effective Jan. 1 require ACA marketplace, Medicare and Medicaid plans to offer opt-in or opt-out for automated data sharing, but do not cover employer plans that serve more than 160 million people.",
+              "strategic_implication": "Pixel and tracker litigation has moved from hospitals to payers. Any organization running a patient or member portal should audit third-party scripts, and the incoming Democratic Congress may use these cases to push health-data privacy legislation in 2027.",
+              "confidence": "high",
+              "tags": [
+                "privacy",
+                "tracking-pixels",
+                "payers",
+                "hipaa",
+                "litigation"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-ai-health-memory-portability-opinion",
+              "canonical_topic": "ai-health-memory-portability-opinion",
+              "duplicate_group": "consumer-health-ai",
+              "priority_score": 5,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T09:30:00Z"
+                }
+              ],
+              "title": "STAT opinion: as consumers use chatbots for care, their AI-held health history needs to be portable",
+              "summary": "The authors note that about one-third of U.S. adults used an AI chatbot for health information in the past year and that OpenAI reports 40 million people a day ask ChatGPT health questions globally. Forty-four percent of U.S. adults using AI for health did so partly because they lacked a regular provider or could not get an appointment. They argue patients should be able to move the health history their AI tools accumulate.",
+              "strategic_implication": "Consumer AI is becoming a de facto front door for people without primary care. Health systems should decide how they will ingest or reconcile chatbot-held history, and policymakers may extend data-portability expectations beyond HIPAA-covered entities.",
+              "confidence": "medium",
+              "tags": [
+                "consumer-ai",
+                "chatbots",
+                "data-portability",
+                "primary-care-access",
+                "opinion"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-arul-health-2m-agentic-care-navigation",
+              "canonical_topic": "arul-health-2m-agentic-care-navigation",
+              "duplicate_group": "ai-care-navigation",
+              "priority_score": 5,
+              "primary_source": "MedCity News",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "MedCity News",
+                  "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T23:19:22Z"
+                }
+              ],
+              "title": "Arul Health raises $2.1 million for free, text-based AI agents that handle patients' billing, insurance and scheduling",
+              "summary": "Redesign Health led the pre-seed round, with Techstars, Northwestern Medicine and the American Cancer Society participating. Arul's agents, backed by human navigators, help patients find financial support, resolve insurance and billing issues, book appointments and arrange rides, and the company provides de-identified navigation data for research. It plans to move to outcome-based payment from healthcare partners, such as per completed visit or screening.",
+              "strategic_implication": "Navigation is shifting from employer- and payer-sponsored benefits to direct-to-patient AI. Cancer programs and safety-net systems could test such tools for financial counseling and no-show reduction, but should require clear escalation to humans and data-use terms.",
+              "confidence": "high",
+              "tags": [
+                "care-navigation",
+                "ai-agents",
+                "funding",
+                "oncology",
+                "patient-financial-experience"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Market and Industry Signals",
+          "synthesis": "AstraZeneca ended a once-projected $5 billion bispecific, while Merck and Moderna's mRNA melanoma vaccine heads to a June 2027 FDA decision. A ruling on more than 4,000 GLP-1 injury cases is pending. Payer network narrowing in New York Medicaid, Brown Health's negative outlook and an Encompass-Piedmont rehab expansion show the financial and capacity pressures heading into 2027.",
+          "items": [
+            {
+              "item_id": "2026-12-23-astrazeneca-discontinues-volrustomig",
+              "canonical_topic": "astrazeneca-discontinues-volrustomig",
+              "duplicate_group": "oncology-pipeline",
+              "priority_score": 7,
+              "primary_source": "BioPharma Dive",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "BioPharma Dive",
+                  "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T21:16:00Z"
+                }
+              ],
+              "title": "AstraZeneca ends its volrustomig program, a PD-1/CTLA-4 bispecific it had projected at more than $5 billion in peak sales",
+              "summary": "AstraZeneca will wind down all ongoing trials, including head and neck, cervical cancer and mesothelioma, citing data across the program and a recent Phase 3 lung cancer failure. The company had called volrustomig part of its foundation for growth into the next decade. Analysts said the setback increases pressure on AstraZeneca's other next-generation cancer bets.",
+              "strategic_implication": "Combining checkpoint targets in one molecule has not solved CTLA-4 toxicity and efficacy trade-offs. Cancer centers with patients enrolled should plan transitions off trial; investors and partners should expect more scrutiny of the bispecific checkpoint class.",
+              "confidence": "high",
+              "tags": [
+                "oncology",
+                "astrazeneca",
+                "bispecifics",
+                "clinical-trials",
+                "pipeline"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-fda-accepts-intismeran-mrna-cancer-vaccine-review",
+              "canonical_topic": "fda-accepts-intismeran-mrna-cancer-vaccine-review",
+              "duplicate_group": "mrna-cancer-vaccine",
+              "priority_score": 7,
+              "primary_source": "BioPharma Dive",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "BioPharma Dive",
+                  "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T12:42:00Z"
+                }
+              ],
+              "title": "FDA sets a June 28, 2027 decision date for Merck and Moderna's personalized mRNA melanoma vaccine",
+              "summary": "The FDA accepted for review intismeran autogene plus Keytruda, which cut the risk of relapse or death in advanced melanoma by 42% versus Keytruda alone in Phase 3. If approved, it would be the first marketed mRNA-based cancer treatment in the U.S. In the same roundup, Regeneron's subcutaneous 'cemdi-poze' was non-inferior to Soliris in PNH but with more serious infections, and Cullinan shares fell over 15% after a severe neurological event in its CD19 T-cell engager autoimmune study.",
+              "strategic_implication": "Individualized neoantigen vaccines require tumor sequencing, manufacturing turnaround and coordination between oncology and pathology. Cancer centers should begin mapping the logistics and payer pathway now, ahead of a possible mid-2027 launch.",
+              "confidence": "high",
+              "tags": [
+                "mrna",
+                "cancer-vaccine",
+                "fda",
+                "merck",
+                "moderna"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-lilly-novo-glp1-gi-mdl-summary-judgment",
+              "canonical_topic": "lilly-novo-glp1-gi-mdl-summary-judgment",
+              "duplicate_group": "glp1-litigation",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/glp-1s/lilly-novo-seek-to-end-thousands-of-glp-1-lawsuits/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T22:26:45Z"
+                }
+              ],
+              "title": "Judge weighs Lilly and Novo bids to dismiss GI-injury claims in a GLP-1 litigation covering more than 4,000 cases",
+              "summary": "U.S. District Judge Karen Spencer Marston in the Eastern District of Pennsylvania heard summary judgment arguments Dec. 3 on gastroparesis, ileus, obstruction and gallbladder claims involving Ozempic, Wegovy, Rybelsus, Mounjaro, Trulicity and Zepbound; 4,182 cases were pending as of Dec. 1. She has not ruled on those motions or on expert exclusion. Preemption and label-adequacy arguments are set for Jan. 19. A separate, smaller MDL covers other alleged injuries.",
+              "strategic_implication": "A ruling for the manufacturers would remove a key overhang as GLP-1 use expands; a ruling against them would add pressure for label changes and documentation. Prescribers and employers covering GLP-1s should ensure informed-consent and GI-risk documentation is consistent either way.",
+              "confidence": "high",
+              "tags": [
+                "glp-1",
+                "litigation",
+                "lilly",
+                "novo-nordisk",
+                "drug-safety"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-anthem-ny-medicaid-network-terminations-mssny",
+              "canonical_topic": "anthem-ny-medicaid-network-terminations-mssny",
+              "duplicate_group": "payer-network-adequacy",
+              "priority_score": 7,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/contracting/new-york-physicians-seek-state-review-of-anthem-network-terminations/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T20:28:33Z"
+                }
+              ],
+              "title": "New York's medical society asks the state to review Anthem's removal of NYC-area physicians from Medicaid, CHIP and Essential Plan networks",
+              "summary": "The Medical Society of the State of New York says primary care, pediatric and mental health physicians received termination notices citing 'systematic network optimization' without individual explanations; it did not say how many or when terminations take effect. It also called for an investigation like the attorney general's ghost-network probe that led Carelon Behavioral Health to agree to up to $8 million in restitution. Anthem says its network still meets state requirements and it is supporting continuity of care.",
+              "strategic_implication": "Medicaid plans under HR 1 cost pressure are narrowing networks, shifting volume and continuity-of-care burdens to remaining providers. Practices should track terminations by payer and product, and health systems should assess whether network narrowing will push patients to their EDs and clinics.",
+              "confidence": "high",
+              "tags": [
+                "medicaid",
+                "network-adequacy",
+                "anthem",
+                "new-york",
+                "physicians"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-fitch-brown-university-health-negative-outlook",
+              "canonical_topic": "fitch-brown-university-health-negative-outlook",
+              "duplicate_group": "health-system-credit",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/finance/fitch-affirms-brown-university-health-keeps-negative-outlook/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T22:04:07Z"
+                }
+              ],
+              "title": "Fitch affirms Brown University Health at BBB+ but keeps a negative outlook after a $46 million FY2026 operating loss",
+              "summary": "Brown Health posted a -0.9% operating margin for the year ended Sept. 30, versus +0.9% the prior year, as expenses rose 13.1% to $4.9 billion and revenue 11%. It had about 100 days cash on hand and $125 million drawn on credit lines, up from zero. Fitch cited weaker liquidity after a 2025 debt issuance and high planned capital spending, but held the rating because of one-time items including weather disruption and about $20 million in nonrecurring charges. The system cut or merged 10 senior leadership roles and offered buyouts to about 200 employees.",
+              "strategic_implication": "Fitch is giving systems room for one-time items but watching liquidity and capital plans closely. Mid-tier systems integrating acquisitions should expect rating agencies to focus on line-of-credit draws and capital pacing in 2027.",
+              "confidence": "high",
+              "tags": [
+                "credit-ratings",
+                "fitch",
+                "hospital-finance",
+                "rhode-island",
+                "margins"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-encompass-augusta-rehab-expands-84-beds",
+              "canonical_topic": "encompass-augusta-rehab-expands-84-beds",
+              "duplicate_group": "post-acute-capacity",
+              "priority_score": 4,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/capital/georgia-rehab-hospital-to-expand-to-84-beds/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T22:10:23Z"
+                }
+              ],
+              "title": "Encompass-Piedmont joint venture adds 14 rooms to bring Rehabilitation Hospital of Augusta to 84 beds",
+              "summary": "The 9,300-square-foot addition at the Augusta, Ga., inpatient rehabilitation hospital, jointly owned by Encompass Health and Piedmont, could open in September, alongside a larger therapy gym and cafeteria and a separate patient-transport entrance. The facility treats stroke, brain and spinal cord injury, limb loss and hip fracture patients.",
+              "strategic_implication": "Acute systems continue to use joint ventures to add post-acute capacity that speeds discharges. Systems with long lengths of stay for stroke and orthopedic patients should evaluate IRF partnerships as a throughput lever.",
+              "confidence": "high",
+              "tags": [
+                "post-acute",
+                "inpatient-rehab",
+                "joint-ventures",
+                "georgia",
+                "capacity"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Provider Operations",
+          "synthesis": "Year-end leadership and operations reviews point to process over tools: upstream revenue integrity, payer-side prior authorization cuts and broader COO portfolios as systems prepare for HR 1. In Florida, Johns Hopkins All Children's resolved the Kowalski case without payment.",
+          "items": [
+            {
+              "item_id": "2026-12-23-jh-all-childrens-kowalski-case-resolved",
+              "canonical_topic": "jh-all-childrens-kowalski-case-resolved",
+              "duplicate_group": "jh-all-childrens-kowalski",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/johns-hopkins-all-childrens-resolves-lawsuit-made-famous-by-netflix-documentary/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T22:16:22Z"
+                }
+              ],
+              "title": "Johns Hopkins All Children's and the Kowalski family resolve the 'Take Care of Maya' case before retrial, with the hospital saying it will pay nothing",
+              "summary": "A mediator reported the St. Petersburg, Fla., case 'totally resolved' after Dec. 17-18 mediation, and dismissals are expected within 30 days. A hospital spokesperson said there was no financial settlement. The resolution came weeks after a judge allowed false imprisonment, battery and most medical negligence claims to proceed to retrial; a 2023 jury verdict had been overturned. The judge kept a Jan. 4 conference and asked how the settlement affects attorney fees, lenders and a judgment-preservation insurance policy.",
+              "strategic_implication": "The case remains a reference point for how hospitals handle suspected child abuse referrals and family communication. Pediatric programs should keep child-protection team protocols, documentation and family-rights communications under regular legal review.",
+              "confidence": "high",
+              "tags": [
+                "florida",
+                "litigation",
+                "pediatrics",
+                "child-protection",
+                "risk-management"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-c-suite-trends-2027-roles-consolidation",
+              "canonical_topic": "c-suite-trends-2027-roles-consolidation",
+              "duplicate_group": "health-system-leadership",
+              "priority_score": 6,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/hospital-management-administration/5-c-suite-trends-to-watch-in-2027/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T22:55:43Z"
+                }
+              ],
+              "title": "Becker's 2027 C-suite outlook: broader COO portfolios, at least 44 systems adding C-suite roles, and some rethinking how many leaders they need",
+              "summary": "About 43% of hospitals operate at a loss, up from about 33% before the pandemic, per Kaufman Hall, with most HR 1 hospital provisions taking effect over the next 12 months. A WittKieffer survey found 80% of COOs say responsibilities grew significantly over three years. Lee Health split ambulatory and acute COO roles, several hospitals paired COO with CNO or president, and Henry Ford Health moved away from a single COO. At least 44 systems added C-suite roles in 2026, including at least 10 AI, data and digital roles.",
+              "strategic_implication": "Boards should match executive structure to strategy rather than adding titles by default: clarify who owns AI governance, ambulatory growth and Medicaid-cut response, and whether consolidating roles creates single points of failure.",
+              "confidence": "high",
+              "tags": [
+                "leadership",
+                "c-suite",
+                "coo",
+                "governance",
+                "hr1"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-rcm-leaders-cash-flow-boosters-2026",
+              "canonical_topic": "rcm-leaders-cash-flow-boosters-2026",
+              "duplicate_group": "revenue-cycle-performance",
+              "priority_score": 5,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/healthcare-information-technology/big-cash-flow-boosters-from-9-rcm-leaders/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T13:31:02Z"
+                }
+              ],
+              "title": "Nine revenue cycle leaders say their biggest 2026 cash-flow gains came from upstream integrity and accountability, not a single tool",
+              "summary": "Leaders at Children's Hospital of Philadelphia, UC Davis Health and others pointed to aligning documentation, coding and revenue integrity before claims reach billing, KPI accountability across divisions, upstream charge capture, affordable self-pay packages and even a QR code on patient statements.",
+              "strategic_implication": "With McKinsey finding few systems can show lower cost from RCM AI, the practical lesson is process first: fix front-end data and charge capture, then automate. CFOs should tie 2027 RCM investments to specific denial and days-in-AR targets.",
+              "confidence": "high",
+              "tags": [
+                "revenue-cycle",
+                "cash-flow",
+                "denials",
+                "charge-capture",
+                "finance"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-payer-leaders-prior-auth-reductions",
+              "canonical_topic": "payer-leaders-prior-auth-reductions",
+              "duplicate_group": "prior-authorization-reform",
+              "priority_score": 6,
+              "primary_source": "Becker's Payer Issues",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Payer Issues",
+                  "url": "https://www.beckerspayer.com/payer/the-prior-authorization-changes-payer-leaders-are-most-proud-of/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T18:08:43Z"
+                }
+              ],
+              "title": "Payer executives cite cutting prior authorization outright, from a roughly 30% UnitedHealthcare reduction to dropping it for 86% of MRIs",
+              "summary": "Optum's chief medical officer pointed to UnitedHealthcare's 2026 plan to reduce prior authorization requirements by about 30%, and other plan leaders described removing authorization for 86% of MRIs and, in one case, operating with no prior authorization at all.",
+              "strategic_implication": "Payer-side reductions create an opening for providers to renegotiate administrative terms and redeploy authorization staff. Track which services each payer has actually removed and confirm denial rates do not simply shift to post-service review.",
+              "confidence": "high",
+              "tags": [
+                "prior-authorization",
+                "payers",
+                "administrative-burden",
+                "utilization-management"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Workforce & Clinical Practice",
+          "synthesis": "AI became a strike issue as about 25,000 Kaiser nurses walked out for 48 hours. CDC issued a health advisory on domestic clade Ib mpox spread and released a measles elimination plan with no budget yet. KFF documented medically risky ICE transfers, and STAT flagged food insecurity as SNAP enrollment falls.",
+          "items": [
+            {
+              "item_id": "2026-12-23-kaiser-nurses-48-hour-ai-strike",
+              "canonical_topic": "kaiser-nurses-48-hour-ai-strike",
+              "duplicate_group": "nursing-ai-labor",
+              "priority_score": 8,
+              "primary_source": "AP",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "AP",
+                  "url": "https://apnews.com/article/kaiser-nurses-strike-ai-union-california-concerns-803d996affaf3bcfedfd927ed1dbe6dc",
+                  "source_type": "web",
+                  "published_at": "2026-12-22T01:08:00Z"
+                },
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/practicemanagement/medicolegal/124386",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T14:34:52Z"
+                }
+              ],
+              "title": "Thousands of Kaiser Permanente nurses in California hold a 48-hour strike centered on artificial intelligence",
+              "summary": "The California Nurses Association, representing about 25,000 Kaiser nurses and nurse practitioners at 22 facilities in Northern and Central California and Los Angeles, began the strike Dec. 21. Its proposals include data safeguards, limits on nurse liability when AI harms patients, and the right to opt out of AI tools nurses consider unsafe; the union says bargaining since July produced little movement. Kaiser called a holiday strike during peak respiratory season irresponsible and kept facilities open under contingency plans.",
+              "strategic_implication": "AI governance is now a collective bargaining issue. Systems deploying AI in nursing workflows should involve frontline nurses in tool selection, define liability and override rights in policy, and expect AI terms in upcoming contracts.",
+              "confidence": "high",
+              "tags": [
+                "nursing",
+                "labor",
+                "ai-governance",
+                "kaiser-permanente",
+                "strike"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-cdc-measles-elimination-plan-released",
+              "canonical_topic": "cdc-measles-elimination-plan-released",
+              "duplicate_group": "measles-elimination",
+              "priority_score": 8,
+              "primary_source": "MedPage Today",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124401",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T21:28:57Z"
+                },
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T17:01:52Z"
+                }
+              ],
+              "title": "CDC releases its measles elimination plan, estimating three to seven years to regain status but deferring budget and implementation details to February",
+              "summary": "Following the Dec. 17 draft, the released plan keeps five pillars: preparedness and response, community trust, rebuilding population immunity, detection, and global control. CDC Director Erica Schwartz said regaining elimination could take three to seven years. More than 9,200 confirmed cases have been reported this year, with more than two dozen deaths, versus about 2,300 last year. Experts said the plan lacks targets, a budget, deadlines and a lead; CDC awarded $100 million to states this fall, which health officials say falls far short.",
+              "strategic_implication": "Without new federal funding, measles response costs will keep landing on state and local health departments and hospitals. Plan for continued exposure investigations, staff immunity verification and isolation capacity through 2027, and watch the February details for grant opportunities.",
+              "confidence": "high",
+              "tags": [
+                "measles",
+                "cdc",
+                "vaccination",
+                "public-health",
+                "outbreak-response"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-cdc-han-clade-ib-mpox-domestic-transmission",
+              "canonical_topic": "cdc-han-clade-ib-mpox-domestic-transmission",
+              "duplicate_group": "mpox-clade-i",
+              "priority_score": 8,
+              "primary_source": "CDC",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "CDC Health Alert Network",
+                  "url": "https://www.cdc.gov/han/php/notices/han00535.html",
+                  "source_type": "web",
+                  "published_at": "2026-12-21T00:00:00Z"
+                },
+                {
+                  "source": "MedPage Today",
+                  "url": "https://www.medpagetoday.com/practicemanagement/medicolegal/124386",
+                  "source_type": "rss",
+                  "published_at": "2026-12-22T14:34:52Z"
+                }
+              ],
+              "title": "CDC health advisory: clade Ib mpox is now spreading domestically and overtaking clade IIb as the predominant U.S. strain",
+              "summary": "More than 360 confirmed clade Ib cases have been reported in 31 states and Puerto Rico since November 2024, more than 300 of them since June 2026. Since August, a growing share of cases have had no travel link, and as of November most new cases had none, indicating sustained U.S. transmission. Weekly cases rose from about 30 in summer to about 56 in fall, well below the 2022 peak. CDC says general-population risk remains low; people with immunosuppression, pregnant people and children face higher risk of severe disease, and JYNNEOS is recommended for prevention and post-exposure use.",
+              "strategic_implication": "Clinicians should test for mpox regardless of travel history, and health systems should confirm JYNNEOS supply, infection-control guidance and pediatric and obstetric pathways. Health departments should monitor clade-specific severity as transmission expands.",
+              "confidence": "high",
+              "tags": [
+                "mpox",
+                "cdc-han",
+                "infectious-disease",
+                "surveillance",
+                "vaccination"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-kff-ice-deportation-medical-clearance",
+              "canonical_topic": "kff-ice-deportation-medical-clearance",
+              "duplicate_group": "immigration-health",
+              "priority_score": 6,
+              "primary_source": "KFF Health News",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "KFF Health News",
+                  "url": "https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T10:00:00Z"
+                }
+              ],
+              "title": "KFF Health News finds ICE is moving seriously ill detainees and planning deportations without medical clearance",
+              "summary": "Reviewing thousands of court records and interviewing experts, lawyers and relatives, KFF Health News found cases where ICE transported detainees against medical guidance, including from its own medical staff in one case, and some deportations failed because detainees deteriorated in custody. One Florida detainee with sickle cell disease said requests for his daily hydroxyurea went unanswered for days before he was flown to Colorado and developed severe symptoms.",
+              "strategic_implication": "Hospitals near detention and staging sites should expect more emergency transfers of detainees with uncontrolled chronic disease. Clarify policies for treating patients in federal custody, medication continuity and communication with detention medical staff.",
+              "confidence": "high",
+              "tags": [
+                "immigration",
+                "detention",
+                "chronic-disease",
+                "emergency-care",
+                "public-health"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-cno-coo-dual-role-leadership",
+              "canonical_topic": "cno-coo-dual-role-leadership",
+              "duplicate_group": "nursing-leadership",
+              "priority_score": 5,
+              "primary_source": "Becker's Hospital Review",
+              "source_tier": "Tier 2",
+              "source_refs": [
+                {
+                  "source": "Becker's Hospital Review",
+                  "url": "https://www.beckershospitalreview.com/hospital-management-administration/1-teams-alarm-is-no-big-deal-to-another-how-dual-role-leaders-help-them-communicate/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T13:10:18Z"
+                }
+              ],
+              "title": "Hybrid CNO-COO roles spread as systems seek clinical-operational alignment and leaner executive teams",
+              "summary": "Leaders holding combined chief nursing and chief operating titles at Oswego Health and Vanderbilt Bedford County Hospital described the advantage of seeing decisions from both clinical and operational sides and connecting care priorities to new service lines. The hardest part, they said, is getting teams that speak different languages to communicate. Some systems combine the roles for budget reasons, others to simplify planning.",
+              "strategic_implication": "Dual roles can speed decisions in smaller hospitals but risk overloading one leader. If combining roles, build strong deputy structures in nursing practice and operations and define which decisions require separate clinical sign-off.",
+              "confidence": "high",
+              "tags": [
+                "nursing-leadership",
+                "coo",
+                "workforce",
+                "rural-hospitals",
+                "governance"
+              ]
+            },
+            {
+              "item_id": "2026-12-23-chronic-disease-2027-metrics-snap-food-insecurity",
+              "canonical_topic": "chronic-disease-2027-metrics-snap-food-insecurity",
+              "duplicate_group": "chronic-disease-policy",
+              "priority_score": 6,
+              "primary_source": "STAT",
+              "source_tier": "Tier 1",
+              "source_refs": [
+                {
+                  "source": "STAT",
+                  "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/",
+                  "source_type": "rss",
+                  "published_at": "2026-12-23T09:30:00Z"
+                }
+              ],
+              "title": "STAT's 2027 chronic disease watch list starts with hunger, as nearly 6 million people have left SNAP since the 2025 tax law",
+              "summary": "Citing independent estimates, STAT reports nearly 6 million people dropped from SNAP between July 2025 and November 2026, including nearly 2 million children, per the Center on Budget and Policy Priorities, changes not explained by unemployment. A CSIS-Gallup survey found 15% of U.S. children lived in homes with very low food security in the prior 30 days, and USDA ended its annual food insecurity survey in 2025. STAT will also track disease rates and coverage and access as MAHA school-food and ultra-processed food policies roll out.",
+              "strategic_implication": "Food insecurity drives diabetes, hypertension and pediatric utilization. Health systems and Medicaid plans should expand food screening and referral capacity, and use their own data to fill the gap left by the discontinued federal survey for community health needs assessments.",
+              "confidence": "high",
+              "tags": [
+                "food-insecurity",
+                "snap",
+                "chronic-disease",
+                "maha",
+                "social-drivers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-22",
       "generated_at": "2026-12-22T13:55:00Z",
       "headline": "Today's Healthcare Insights",
@@ -20668,687 +21558,7 @@
           ]
         }
       ]
-    },
-    {
-      "edition_date": "2026-11-11",
-      "generated_at": "2026-11-11T19:00:00Z",
-      "headline": "Today's Healthcare Insights",
-      "subheadline": "A cross-source executive briefing on healthcare policy, operations, and market signals.",
-      "summary_note": "The U.S. may lose measles elimination status as a PAHO panel meets, and USDA proposed SNAP changes that would cut benefits for an estimated 6.3 million people. Oura is buying Counsel Health for $625 million, the Surgery Partners bidding war reached $6 billion, Beam's sickle cell base-editing therapy hit its pivotal goal and most hospitals are not ready for Medicare's mandatory CJR-X joint bundle. Sources include STAT, the Federal Register, KFF Health News, Healthcare Dive, BioPharma Dive, MedTech Dive, MedCity News and Becker's.",
-      "publish_ready": true,
-      "source_run": {
-        "sources_targeted": [
-          "Gmail labels InsightsSources/Healthcare Brew, Healthcare Dive, Hospitalogy, Modern Healthcare",
-          "STAT News RSS (main, health, pharma, health-tech, politics, biotech)",
-          "Healthcare Dive RSS",
-          "BioPharma Dive, MedTech Dive, MedCity News, KFF Health News, Becker's Hospital Review and Fierce Healthcare RSS"
-        ],
-        "sources_successful": [
-          "STAT News RSS fetched and screened for Nov. 10-11",
-          "Healthcare Dive, BioPharma Dive, MedTech Dive, MedCity News, KFF Health News and Becker's RSS fetched and screened",
-          "Articles read on Healthcare Dive, BioPharma Dive, MedTech Dive, MedCity News, KFF Health News, Becker's and STAT to verify figures; SNAP figures verified in the Federal Register proposed rule"
-        ],
-        "sources_failed": [
-          "Gmail: label searches for all four InsightsSources labels and sender searches since Nov. 9 returned no messages in the connected mailbox; RSS sources used instead.",
-          "Fierce Healthcare RSS returned malformed XML and was not parsed.",
-          "STAT+ articles (USPSTF waivers, MFN letters, MDCalc, Oura, Lilly lawsuit, Biogen) were paywalled; those items rely on visible text, RSS descriptions and corroborating sources."
-        ],
-        "run_notes": "23 items cover developments reported from midday Nov. 10 through Nov. 11. Checked against the prior 30 editions for repeats; excluded Bayer's Sunharbo approval, the GLP-1 NAION warning, Labcorp-Millennium, the Nebraska work-requirements story and BIO's biotech plan already covered Nov. 10. STAT's Wyden-Sanders Medicare for All item overlaps Nov. 4 and Nov. 10 coverage and was not repeated. The PHI Health employer-lawsuit item is a new angle distinct from the Nov. 9 unpaid-awards analysis. Healthcare Dive and Becker's differ on whether the raised Surgery Partners bid came Nov. 9 or Nov. 10, so no date is given."
-      },
-      "editorial_buckets": [
-        {
-          "name": "Policy, Payment, and Regulation",
-          "synthesis": "Public-health and safety-net policy dominated: the U.S. faces a likely loss of measles elimination status, USDA proposed cutting SNAP for 6.3 million people, and STAT found blanket ethics waivers for the USPSTF. Democrats are preparing oversight of drug pricing deals, while employers are being sued over surprise-billing awards.",
-          "items": [
-            {
-              "item_id": "2026-11-11-us-measles-elimination-paho-review",
-              "canonical_topic": "us-measles-elimination-paho-review",
-              "duplicate_group": "us-measles-elimination-paho-review",
-              "priority_score": 9,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/11/health-news-us-may-soon-lose-measles-elimination-status/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-11T12:56:13Z"
-                }
-              ],
-              "title": "PAHO panel opens four-day review of whether the U.S. has kept measles elimination status",
-              "summary": "A Pan American Health Organization committee began a four-day meeting on Nov. 11 to decide whether the U.S. has maintained measles elimination. STAT reports that all signs point to the U.S. losing the status after cases soared this year, with at least eight measles deaths reported in 2026. In January, then-CDC official Ralph Abraham called losing the status 'the cost of doing business.'",
-              "strategic_implication": "Loss of elimination status would be a reputational and operational marker, not just a label: expect pressure on state immunization programs, school-entry enforcement and hospital infection-control readiness. Health systems should confirm staff immunity records, isolation capacity and exposure-notification playbooks ahead of winter respiratory season.",
-              "confidence": "high",
-              "tags": [
-                "measles",
-                "vaccination",
-                "public-health",
-                "paho",
-                "outbreaks"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-usda-snap-categorical-eligibility-rule",
-              "canonical_topic": "usda-snap-categorical-eligibility-rule",
-              "duplicate_group": "usda-snap-categorical-eligibility-rule",
-              "priority_score": 9,
-              "primary_source": "Federal Register",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "Federal Register",
-                  "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility",
-                  "source_type": "web",
-                  "published_at": "2026-11-10T13:45:00Z"
-                }
-              ],
-              "title": "USDA proposes ending broad-based SNAP categorical eligibility, cutting an estimated 6.3 million people",
-              "summary": "A USDA proposed rule published Nov. 10 would limit SNAP categorical eligibility to households receiving TANF cash assistance, ending the use of non-cash TANF services to qualify households. USDA estimates 3.2 million households, or 6.3 million people (17.6% of participants), would lose benefits in FY 2029, cutting federal SNAP spending by about $44.6 billion over FY 2027-2031. Comments are due Dec. 10.",
-              "strategic_implication": "Food insecurity is a direct driver of avoidable utilization, so hospitals, Medicaid plans and FQHCs with social-needs programs should model higher demand for food referrals in 2028-2029. Because SNAP also confers school-meal and WIC eligibility, community-benefit and population-health teams should consider joining the comment record.",
-              "confidence": "high",
-              "tags": [
-                "snap",
-                "usda",
-                "social-determinants",
-                "food-insecurity",
-                "proposed-rule"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-uspstf-blanket-conflict-waivers",
-              "canonical_topic": "uspstf-blanket-conflict-waivers",
-              "duplicate_group": "uspstf-blanket-conflict-waivers",
-              "priority_score": 8,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/11/kennedy-hhs-preventive-care-panel-conflict-interest-waivers/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-11T09:30:00Z"
-                }
-              ],
-              "title": "HHS granted blanket conflict-of-interest waivers to every USPSTF member, STAT finds",
-              "summary": "Federal officials granted blanket ethics waivers to every member of the U.S. Preventive Services Task Force, according to documents obtained by STAT. Two members own private medical practices that could profit from panel recommendations, and other disclosed interests include pharmaceutical and device stocks. STAT reports newer members have more extensive conflicts, which contrasts with Secretary Kennedy's criticism of corporate influence in health care.",
-              "strategic_implication": "USPSTF A and B grades drive no-cost-sharing coverage under the ACA, so questions about panel independence raise legal and political risk for future recommendations. Payers and preventive-service lines should track whether new grades draw challenges and whether the incoming Democratic majority makes the waivers an oversight target.",
-              "confidence": "medium",
-              "tags": [
-                "uspstf",
-                "hhs",
-                "preventive-care",
-                "ethics",
-                "coverage-mandates"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-democrats-probe-mfn-drug-deals",
-              "canonical_topic": "democrats-probe-mfn-drug-deals",
-              "duplicate_group": "democrats-probe-mfn-drug-deals",
-              "priority_score": 7,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/10/democrats-investigate-most-favored-nation-deals-letters-drugmakers/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T23:55:00Z"
-                }
-              ],
-              "title": "Incoming Democratic chairs send new letters to all 27 drugmakers with MFN pricing deals",
-              "summary": "Incoming Democratic committee chairs sent a new round of letters to all 27 companies that signed most-favored-nation drug pricing agreements with the Trump administration, according to a congressional source cited by STAT. The deals tie Medicaid drug prices to levels in peer countries. Democrats expect the agreements to be a major oversight priority after they take the majority in January.",
-              "strategic_implication": "Manufacturers should prepare for document requests and hearings on deal terms, and state Medicaid programs should not assume MFN-linked pricing is stable. Expect oversight to pair with the Wyden-Sanders coverage agenda, raising the profile of drug pricing in the first months of the new Congress.",
-              "confidence": "medium",
-              "tags": [
-                "drug-pricing",
-                "mfn",
-                "congress",
-                "oversight",
-                "medicaid"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-phi-health-sues-employers-nsa-awards",
-              "canonical_topic": "phi-health-sues-employers-nsa-awards",
-              "duplicate_group": "phi-health-sues-employers-nsa-awards",
-              "priority_score": 7,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/11/no-surprises-act-phi-health-air-ambulance-sues-employers/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-11T09:30:00Z"
-                }
-              ],
-              "title": "Air ambulance firm PHI Health is suing hundreds of employers to collect No Surprises Act awards",
-              "summary": "STAT reports PHI Health has sued hundreds of employers, including Amazon, Walmart, Eli Lilly and Toyota, seeking tens of millions of dollars in unpaid or delayed arbitration awards. One Kentucky contractor was dropped from a suit after Anthem confirmed his plan was fully insured. Elevance says PHI charges 700% of Medicare rates; Georgetown researchers estimate the arbitration process has added about $20 billion in costs.",
-              "strategic_implication": "Self-funded employers now face direct litigation exposure from the No Surprises Act process, not just higher claims. Benefits leaders should review TPA contracts for who pays arbitration awards and on what timeline, and providers will watch whether these suits become a template for collecting unpaid awards.",
-              "confidence": "medium",
-              "tags": [
-                "no-surprises-act",
-                "air-ambulance",
-                "employers",
-                "erisa",
-                "litigation"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-aca-enrollment-navigator-cuts-young-adults",
-              "canonical_topic": "aca-enrollment-navigator-cuts-young-adults",
-              "duplicate_group": "aca-enrollment-navigator-cuts-young-adults",
-              "priority_score": 6,
-              "primary_source": "KFF Health News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "KFF Health News",
-                  "url": "https://kffhealthnews.org/insurance/healthq-beginners-guide-buying-insurance-aca-marketplace-obamacare-free-assisters/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T10:00:00Z"
-                }
-              ],
-              "title": "Young adults face 2027 ACA enrollment with roughly 90% less federal navigator funding",
-              "summary": "KFF Health News follows a 22-year-old uninsured St. Louis worker getting help from an independent assister. For 2027, a single adult earning up to $63,480 may qualify for a subsidy; at $30,000 the tax credit covers nearly three-quarters of the cost. The administration cut navigator and assister funding by about 90% in 2025, calling the program inefficient, and Ohio's paid navigators fell from 50 to five. The federal deadline is Jan. 15.",
-              "strategic_implication": "Fewer navigators means more uninsured young adults who are subsidy-eligible but never enroll, adding to uncompensated care. Hospitals, FQHCs and Medicaid plans with community-outreach budgets can fill part of the gap with on-site enrollment help before Jan. 15.",
-              "confidence": "high",
-              "tags": [
-                "aca",
-                "open-enrollment",
-                "navigators",
-                "uninsured",
-                "young-adults"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Digital Health and AI",
-          "synthesis": "Oura's $625 million Counsel Health deal shows wearable makers moving into diagnosis and virtual care. New tools and expert panels focused on guardrails, clinician trust and governance rather than speed alone.",
-          "items": [
-            {
-              "item_id": "2026-11-11-oura-acquires-counsel-health",
-              "canonical_topic": "oura-acquires-counsel-health",
-              "duplicate_group": "oura-acquires-counsel-health",
-              "priority_score": 8,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/10/oura-acquires-counsel-health-big-bet-ai-care/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T17:14:42Z"
-                },
-                {
-                  "source": "MedCity News",
-                  "url": "https://medcitynews.com/2026/11/ouras-buys-counsel-for-625m-but-will-payers-and-consumers-get-on-board/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-11T00:12:49Z"
-                }
-              ],
-              "title": "Oura agrees to buy clinical AI startup Counsel Health for $625 million",
-              "summary": "Oura said Nov. 10 it will acquire Counsel Health for $625 million in cash, with closing expected by year-end. Counsel's AI chatbot discusses users' health concerns and can hand them to a clinician for telehealth care. Oura will build the service into its app with a 30-day free trial, then $159 a year, on top of ring and subscription costs; it cites more than 6 million members. The deal comes about a month after Oura delayed its IPO.",
-              "strategic_implication": "Wearable companies are moving from data to diagnosis and treatment, competing with primary care, virtual-first plans and retail clinics for the front door. Health systems should decide whether to partner with these platforms for referrals and data exchange or treat them as competitors for low-acuity visits.",
-              "confidence": "high",
-              "tags": [
-                "wearables",
-                "clinical-ai",
-                "telehealth",
-                "m-and-a",
-                "consumer-health"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-mdcalc-crosscover-ai-guardrail",
-              "canonical_topic": "mdcalc-crosscover-ai-guardrail",
-              "duplicate_group": "mdcalc-crosscover-ai-guardrail",
-              "priority_score": 6,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/2026/11/11/mdcalc-launches-crosscover-rumble-strip-for-clinical-ai-chatbots/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-11T09:30:00Z"
-                }
-              ],
-              "title": "MDCalc launches CrossCover to check clinical AI chatbot answers and strip patient data from queries",
-              "summary": "MDCalc announced CrossCover on Nov. 11, a tool meant to help clinicians judge the accuracy of medical AI chatbot answers and screen queries for privacy concerns. Head of AI Graham Walker called it 'an accelerator for clinical generative AI.' Unlike tools from OpenEvidence, Abridge and Epic, CrossCover focuses on removing patient and provider information from clinicians' questions.",
-              "strategic_implication": "Clinicians are already using general chatbots at the point of care, so a privacy and verification layer addresses real HIPAA and accuracy exposure. CMIOs should inventory unsanctioned chatbot use and decide whether to block it, sanction a tool or add a guardrail product like this one.",
-              "confidence": "medium",
-              "tags": [
-                "clinical-ai",
-                "chatbots",
-                "privacy",
-                "clinical-decision-support"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-experts-ai-adoption-governance",
-              "canonical_topic": "experts-ai-adoption-governance",
-              "duplicate_group": "experts-ai-adoption-governance",
-              "priority_score": 6,
-              "primary_source": "Healthcare Dive",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Healthcare Dive",
-                  "url": "https://www.healthcaredive.com/news/8-healthcare-experts-on-adopting-ai-tools-virtual-event/874130/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T16:50:23Z"
-                }
-              ],
-              "title": "Healthcare AI leaders say clinician trust, governance and cost should drive adoption decisions",
-              "summary": "At a Healthcare Dive event, leaders from Mayo Clinic, Ochsner, Epic, Hackensack Meridian, Google Cloud, Machinify and CHAI said AI adoption should hinge on governance, clinician trust and total cost. Mayo said a nurse-built handoff-summary tool saw strong adoption because clinicians helped design it. Ochsner urged cash-strapped hospitals to start with administrative uses like prior authorization, and Hackensack described state-by-state AI rules as a 'wild west.'",
-              "strategic_implication": "The practical lesson is to start where returns are measurable, such as revenue cycle and prior authorization, and involve frontline clinicians in design. Systems operating in several states need a single governance framework that can absorb diverging state rules.",
-              "confidence": "medium",
-              "tags": [
-                "ai-governance",
-                "clinician-trust",
-                "revenue-cycle",
-                "state-regulation"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-wearables-steer-lab-demand",
-              "canonical_topic": "wearables-steer-lab-demand",
-              "duplicate_group": "wearables-steer-lab-demand",
-              "priority_score": 5,
-              "primary_source": "MedCity News",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "MedCity News",
-                  "url": "https://medcitynews.com/2026/11/the-laboratory-industrys-next-competitor-may-be-the-company-on-your-patients-wrist/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T14:46:00Z"
-                }
-              ],
-              "title": "Analysis: Wearables could steer diagnostic demand away from traditional lab channels",
-              "summary": "A MedCity News analysis argues wearable companies may become competitors to clinical labs by detecting health changes before people seek care. It cites Apple Watch rhythm, sleep apnea and hypertension notifications, and describes a model in which 'the wearable notices, the laboratory confirms, and the clinician interprets.' Labcorp OnDemand and Quest already offer consumer-initiated testing.",
-              "strategic_implication": "Read with the Oura-Counsel deal, the signal is that consumer devices will increasingly decide when and where confirmatory testing happens. Lab and outpatient leaders should build simple ordering and result pathways for wearable-triggered patients so that demand lands in their networks.",
-              "confidence": "low",
-              "tags": [
-                "wearables",
-                "laboratory",
-                "diagnostics",
-                "consumer-health"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Market and Industry Signals",
-          "synthesis": "The fight for ambulatory surgery scale intensified as a Bon Secours affiliate raised its Surgery Partners bid to $6 billion. Beam's sickle cell base-editing data, a new bladder robot and early rare-disease and Alzheimer's bets rounded out the pipeline.",
-          "items": [
-            {
-              "item_id": "2026-11-11-surgery-partners-bidding-war-asc",
-              "canonical_topic": "surgery-partners-bidding-war-asc",
-              "duplicate_group": "surgery-partners-bidding-war-asc",
-              "priority_score": 8,
-              "primary_source": "Healthcare Dive",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Healthcare Dive",
-                  "url": "https://www.healthcaredive.com/news/healthspan-partners-ups-surgery-partners-offer-to-6b-after-rival-bid/874313/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T20:42:21Z"
-                },
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/ascension-bon-secours-make-multibillion-dollar-bets-on-ascs/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T22:26:42Z"
-                }
-              ],
-              "title": "Bon Secours affiliate raises Surgery Partners bid to $6 billion after a reported UnitedHealth offer",
-              "summary": "HealthSpan Partners, a Bon Secours Mercy Health affiliate, raised its cash offer for Surgery Partners to $25 a share from $23.50, valuing the deal at $6 billion, with delay payments up to $26.61 a share. Surgery Partners rejected a $28 offer from a bidder Bloomberg identified as UnitedHealth, citing timing and regulatory risk. The deal is expected to close in the first quarter of 2027. Surgery Partners has more than 200 facilities in 30 states, and Ascension closed its $3.9 billion Amsurg purchase in June.",
-              "strategic_implication": "Nonprofit systems and payers are now competing directly for ASC scale, which will push valuations up and intensify competition for orthopedic and spine volume. Systems without an ASC strategy should assess joint ventures before more independent centers are absorbed.",
-              "confidence": "high",
-              "tags": [
-                "ascs",
-                "m-and-a",
-                "bon-secours",
-                "unitedhealth",
-                "outpatient-shift"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-beam-risto-cel-sickle-cell-pivotal",
-              "canonical_topic": "beam-risto-cel-sickle-cell-pivotal",
-              "duplicate_group": "beam-risto-cel-sickle-cell-pivotal",
-              "priority_score": 8,
-              "primary_source": "BioPharma Dive",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "BioPharma Dive",
-                  "url": "https://www.biopharmadive.com/news/beam-sickle-cell-base-editing-risto-cel-results/874242/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T17:06:00Z"
-                }
-              ],
-              "title": "Beam's base-editing sickle cell therapy meets pivotal goal; filing possible by year-end",
-              "summary": "Beam Therapeutics said its pivotal trial of risto-cel met its primary goal of freedom from severe vaso-occlusive crises in 31 patients with 12 months of follow-up, though detailed data were not released. Beam plans to seek FDA approval as soon as year-end, which would be a first for base editing. Shares fell as much as 10%. Vertex's Casgevy has reported $219 million in sales in the first nine months of 2026.",
-              "strategic_implication": "A second gene-editing option will add to the payer and treatment-center questions already raised by Casgevy, including outcomes-based contracts and limited center capacity. Sickle cell centers should plan for patient selection, fertility preservation and long inpatient stays.",
-              "confidence": "medium",
-              "tags": [
-                "gene-editing",
-                "sickle-cell",
-                "cell-and-gene-therapy",
-                "fda"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-pepgen-dm1-splicing-data",
-              "canonical_topic": "pepgen-dm1-splicing-data",
-              "duplicate_group": "pepgen-dm1-splicing-data",
-              "priority_score": 6,
-              "primary_source": "BioPharma Dive",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "BioPharma Dive",
-                  "url": "https://www.biopharmadive.com/news/pepgen-myotonic-dystrophy-dm1-drug-results-freedom/874249/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T21:48:00Z"
-                }
-              ],
-              "title": "PepGen shares nearly double on early myotonic dystrophy data",
-              "summary": "PepGen shares rose more than 90% after Phase 2 data showed its drug PGN-EDODM1 corrected an average 46.5% of splicing errors in six patients with myotonic dystrophy type 1 after four monthly doses. Side effects were mild to moderate, and no cumulative kidney damage was seen over 16 weeks. U.S. dosing remains under an FDA partial hold; higher-dose results are expected in the first half of 2027.",
-              "strategic_implication": "DM1 affects an estimated 110,000 people in the U.S. and Europe and has no approved disease-modifying therapy, so competing RNA programs from PepGen, Novartis and Dyne point to a future high-cost rare-disease category. Neuromuscular centers should track trial access for their patients.",
-              "confidence": "medium",
-              "tags": [
-                "rare-disease",
-                "rna-therapeutics",
-                "biotech",
-                "clinical-trials"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-virtuoso-bladder-robot-de-novo",
-              "canonical_topic": "virtuoso-bladder-robot-de-novo",
-              "duplicate_group": "virtuoso-bladder-robot-de-novo",
-              "priority_score": 6,
-              "primary_source": "MedTech Dive",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "MedTech Dive",
-                  "url": "https://www.medtechdive.com/news/virtuoso-robot-wins-fda-nod-for-bladder-tumor-removal/874261/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T16:05:51Z"
-                }
-              ],
-              "title": "FDA grants de novo authorization to Virtuoso's endoscopic robot for bladder tumor removal",
-              "summary": "The FDA granted de novo authorization to Virtuoso Surgical's system, which places two miniature robotic arms at the tip of a standard endoscope to remove bladder tumors in one piece through the urethra. It is the first device in a new FDA class for endoluminal electromechanical surgical systems. In the first 20 study patients, detrusor muscle was present in 94% of lesions, versus about 70% for conventional resection. A focused U.S. launch is planned for 2027.",
-              "strategic_implication": "Better specimens can improve staging accuracy and may reduce repeat resections, a quality and cost lever for urology programs. Capital committees should watch for outcome data and coding guidance before 2027 purchase decisions.",
-              "confidence": "medium",
-              "tags": [
-                "surgical-robotics",
-                "fda",
-                "urology",
-                "medtech"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-oyster-60m-tau-degraders",
-              "canonical_topic": "oyster-60m-tau-degraders",
-              "duplicate_group": "oyster-60m-tau-degraders",
-              "priority_score": 4,
-              "primary_source": "BioPharma Dive",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "BioPharma Dive",
-                  "url": "https://www.biopharmadive.com/news/oyster-venture-financing-tau-targeted-protein-degraders/874160/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T07:00:00Z"
-                }
-              ],
-              "title": "Oyster Therapeutics raises $60 million, with Lilly participating, for tau-targeting Alzheimer's drugs",
-              "summary": "London-based Oyster Therapeutics announced a $60 million Series A extension led by 4BIO Capital, with Eli Lilly among eight other investors. The company is developing protein degraders aimed at disease-causing tau while sparing healthy tau, and has not said when its lead drug will enter clinical testing. Its CEO likened Alzheimer's drug prospects to 'the next obesity opportunity.'",
-              "strategic_implication": "Big pharma interest in tau suggests a future of combination amyloid-tau regimens, which would add infusion, imaging and monitoring demand for memory-care programs. This is an early-stage signal, not a near-term capacity issue.",
-              "confidence": "low",
-              "tags": [
-                "alzheimers",
-                "biotech-funding",
-                "neurology",
-                "eli-lilly"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-lilly-mounjaro-off-label-lawsuit",
-              "canonical_topic": "lilly-mounjaro-off-label-lawsuit",
-              "duplicate_group": "lilly-mounjaro-off-label-lawsuit",
-              "priority_score": 5,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/pharmalot/2026/11/10/former-lilly-rep-claims-she-was-fired-for-complaining-about-marketing-of-mounjaro-diabetes-drug/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T18:04:30Z"
-                }
-              ],
-              "title": "Former Lilly rep alleges she was fired for objecting to off-label Mounjaro weight-loss promotion",
-              "summary": "A former Eli Lilly sales representative sued in federal court in Texas, alleging she was fired after complaining that reps promoted Mounjaro for weight loss before it was approved for that use. She also alleges a physician presented Mounjaro as a weight-loss option at a Lilly-sponsored luncheon. Lilly denies wrongdoing and says the claim should be dismissed.",
-              "strategic_implication": "The case is an allegation, but it adds to scrutiny of GLP-1 marketing in the same week the FDA added a vision-loss warning. Compliance teams at practices that host industry-sponsored education should reinforce on-label speaking rules.",
-              "confidence": "low",
-              "tags": [
-                "glp-1",
-                "off-label-marketing",
-                "compliance",
-                "eli-lilly",
-                "litigation"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-biogen-dutch-antitrust-tysabri-test",
-              "canonical_topic": "biogen-dutch-antitrust-tysabri-test",
-              "duplicate_group": "biogen-dutch-antitrust-tysabri-test",
-              "priority_score": 5,
-              "primary_source": "STAT News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "STAT News",
-                  "url": "https://www.statnews.com/pharmalot/2026/11/10/dutch-antitrust-regulators-probe-biogen-over-multiple-sclerosis-drug-test/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T13:38:35Z"
-                }
-              ],
-              "title": "Dutch regulators probe Biogen over withholding a free MS safety test from biosimilar patients",
-              "summary": "The Netherlands Authority for Consumers and Markets is investigating whether Biogen abused a dominant position by offering a free blood test only to patients on Tysabri and not to those on rival drugs, including Sandoz's biosimilar Tyruko. Tysabri patients are regularly tested for PML, a potentially fatal brain infection.",
-              "strategic_implication": "Bundling a required safety service with the brand drug is a tactic that can slow biosimilar uptake, and U.S. payers and health systems switching to biosimilars should confirm that equivalent monitoring is available and covered.",
-              "confidence": "medium",
-              "tags": [
-                "biosimilars",
-                "antitrust",
-                "multiple-sclerosis",
-                "biogen"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Provider Operations",
-          "synthesis": "Hospitals face a 2028 mandatory joint bundle most are not ready for, while systems keep moving procedures to outpatient sites. Expense growth outpaced revenue at McLeod, and a small hospital's outage showed the fragility of ancillary services.",
-          "items": [
-            {
-              "item_id": "2026-11-11-cjr-x-hospital-readiness",
-              "canonical_topic": "cjr-x-hospital-readiness",
-              "duplicate_group": "cjr-x-hospital-readiness",
-              "priority_score": 8,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/the-cjr-x-reckoning-coming-for-2217-hospitals/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T21:56:18Z"
-                }
-              ],
-              "title": "Most of the 2,217 hospitals in Medicare's mandatory CJR-X joint bundle are not ready, Duke surgeon warns",
-              "summary": "CMS's mandatory CJR-X model will hold 2,217 hospitals accountable for Medicare hip, knee and ankle replacement episodes through 90 days after discharge starting Jan. 1, 2028, with projected savings of $736 million over five years. A Duke surgeon leading his system's preparation said most hospitals are unprepared and called the model 'a forcing function.' TEAM's 716 hospitals are exempt until that model ends in 2030, and he expects bundles to reach ASCs within three to five years.",
-              "strategic_implication": "With about 13 months before performance starts, orthopedic service lines should map episode costs, post-acute partners and outpatient joint pathways now. Pair this with the ASC bidding war: the hospitals that keep joint volume in-network at lower cost will be best positioned under the bundle.",
-              "confidence": "high",
-              "tags": [
-                "cjr-x",
-                "cmmi",
-                "bundled-payments",
-                "orthopedics",
-                "value-based-care"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-uc-san-diego-434m-outpatient-pavilion",
-              "canonical_topic": "uc-san-diego-434m-outpatient-pavilion",
-              "duplicate_group": "uc-san-diego-434m-outpatient-pavilion",
-              "priority_score": 5,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/capital/uc-san-diego-health-breaks-ground-on-434m-outpatient-pavilion/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T22:23:00Z"
-                }
-              ],
-              "title": "UC San Diego Health breaks ground on $434 million outpatient pavilion built around surgery",
-              "summary": "UC San Diego Health broke ground Nov. 10 on a $434 million, 180,000-square-foot outpatient pavilion in La Jolla expected to open in 2030. It will include an ASC with nine operating rooms, interventional radiology suites, urgent care and extended recovery, focused on orthopedic, spine and neurosurgical care. Moving those services will free inpatient space at Jacobs Medical Center for complex cases.",
-              "strategic_implication": "This is a clear example of the outpatient shift: move procedural volume out to free scarce inpatient beds for higher-acuity work. The extended-recovery design anticipates more same-day procedures that once required admission.",
-              "confidence": "high",
-              "tags": [
-                "outpatient-shift",
-                "capital-projects",
-                "academic-medical-centers",
-                "ascs"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-mcleod-health-fy2026-results",
-              "canonical_topic": "mcleod-health-fy2026-results",
-              "duplicate_group": "mcleod-health-fy2026-results",
-              "priority_score": 4,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/mcleod-healths-operating-income-slips-9-7-in-fiscal-2026-5-things-to-know/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T22:33:49Z"
-                }
-              ],
-              "title": "McLeod Health's operating income falls 9.7% as expenses outpace revenue",
-              "summary": "South Carolina-based McLeod Health reported fiscal 2026 operating income of $137.5 million, down 9.7%, as expenses rose 9.4% to $2.13 billion and revenue rose 8% to $2.26 billion. Net income fell 5.1% to $321.6 million, and days cash on hand rose to about 422.",
-              "strategic_implication": "The pattern of expense growth outrunning revenue growth matches results at many regional systems this cycle. Strong liquidity gives McLeod room to absorb Medicaid and exchange enrollment losses expected in 2027, a buffer many rural-serving systems lack.",
-              "confidence": "high",
-              "tags": [
-                "hospital-finance",
-                "margins",
-                "regional-systems",
-                "south-carolina"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-monadnock-network-outage",
-              "canonical_topic": "monadnock-network-outage",
-              "duplicate_group": "monadnock-network-outage",
-              "priority_score": 5,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/finance/new-hampshire-hospital-cancels-appointments-due-to-network-outage/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T22:44:27Z"
-                }
-              ],
-              "title": "New Hampshire hospital cancels outpatient lab and radiology appointments after network outage",
-              "summary": "Monadnock Community Hospital in Peterborough, N.H., canceled all outpatient laboratory and radiology appointments 'until further notice' on Nov. 10 after a network outage that began with a phone outage on Nov. 9. Its OB-GYN practice remained open. The cause had not been disclosed.",
-              "strategic_implication": "Even without a confirmed cyberattack, a multi-day outage at a small hospital shows how quickly ancillary services stop. Small and critical access hospitals should test downtime procedures for phones, lab and imaging, not just the EHR.",
-              "confidence": "medium",
-              "tags": [
-                "cybersecurity",
-                "downtime",
-                "rural-hospitals",
-                "it-resilience"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Workforce & Clinical Practice",
-          "synthesis": "Ballad Health's systemwide weapons screening reflects rising workplace violence, and researchers urged clinicians to make firearm safety part of dementia care.",
-          "items": [
-            {
-              "item_id": "2026-11-11-ballad-weapons-detection-all-hospitals",
-              "canonical_topic": "ballad-weapons-detection-all-hospitals",
-              "duplicate_group": "ballad-weapons-detection-all-hospitals",
-              "priority_score": 7,
-              "primary_source": "Becker's Hospital Review",
-              "source_tier": "Tier 2",
-              "source_refs": [
-                {
-                  "source": "Becker's Hospital Review",
-                  "url": "https://www.beckershospitalreview.com/quality/patient-safety-outcomes/ballad-health-launches-weapons-detection-at-all-hospitals/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T23:22:44Z"
-                }
-              ],
-              "title": "Ballad Health deploys weapons detection at all hospitals after workplace violence rises 19%",
-              "summary": "Ballad Health began using weapons-detection systems at designated inpatient entrances of all its hospitals on Nov. 11. The system reported 1,541 workplace violence incidents in 2025, nearly 19% more than the year before, and 12 random bag checks at three hospitals found 318 weapons, including 65 guns. A patient recently fired a gun inside Holston Valley Medical Center; no one was injured.",
-              "strategic_implication": "Workplace violence is now a retention and recruitment issue, not only a security one. Systems weighing screening should plan for entrance staffing, patient-experience messaging and data tracking so they can show staff the program is working.",
-              "confidence": "high",
-              "tags": [
-                "workplace-violence",
-                "security",
-                "workforce",
-                "nursing"
-              ]
-            },
-            {
-              "item_id": "2026-11-11-dementia-firearm-access-older-adults",
-              "canonical_topic": "dementia-firearm-access-older-adults",
-              "duplicate_group": "dementia-firearm-access-older-adults",
-              "priority_score": 6,
-              "primary_source": "KFF Health News",
-              "source_tier": "Tier 1",
-              "source_refs": [
-                {
-                  "source": "KFF Health News",
-                  "url": "https://kffhealthnews.org/aging/new-old-age-guns-firearms-safety-dementia-weapons-suicide/",
-                  "source_type": "rss",
-                  "published_at": "2026-11-10T10:00:00Z"
-                }
-              ],
-              "title": "Researchers urge routine firearm-safety talks as at least one-third of people with dementia have gun access",
-              "summary": "KFF Health News reports researchers estimate at least one-third of people with dementia have access to firearms. In 2024, 8,226 Americans 65 and older died by firearms, and more than 90% of older adults' gun deaths are suicides. Only 22 states and D.C. have extreme risk protection order laws, and a 2020 study found only about 5% of dementia caregivers had discussed firearm safety with a professional. One researcher proposed adding the topic to Medicare wellness visits.",
-              "strategic_implication": "Primary care, geriatrics and memory-care programs can add firearm access and safe storage to cognitive-decline workflows and caregiver education. It is a low-cost safety intervention that fits into existing annual wellness visits.",
-              "confidence": "high",
-              "tags": [
-                "dementia",
-                "firearm-safety",
-                "geriatrics",
-                "suicide-prevention",
-                "primary-care"
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-22T13:55:00Z"
+  "last_updated": "2026-12-23T14:05:00Z"
 }
